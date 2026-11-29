@@ -1,0 +1,38 @@
+{
+  "format_version": 1,
+  "seed": 0,
+  "samples_per_object": 8,
+  "source_root": "/Users/enterxx/Desktop/university/4course/smz/validation/technical/input/kitti/training",
+  "frame_ids": [
+    "000000",
+    "000001",
+    "000002",
+    "000003",
+    "000004",
+    "000005",
+    "000006",
+    "000007",
+    "000008",
+    "000009",
+    "000011",
+    "000013",
+    "000014",
+    "000015"
+  ],
+  "training_source_sha256": "78487a0dada8ec929d7f5f74ecc320e4b6f290298c3e1b9739ca2f9003913465",
+  "count": 112,
+  "min": 0,
+  "max": 17,
+  "includes_noop_lengths": true,
+  "vehicle_depth_rule": "Include only vehicles with Z > 0",
+  "speed_kmh": [
+    0,
+    120
+  ],
+  "exposure_ms": [
+    5,
+    33
+  ],
+  "sampling": "Uniform per vehicle for both speed and exposure; no augmentation-probability thinning.",
+  "note": "Caller must use the final training split only; validation and test IDs are excluded."
+}

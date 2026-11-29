@@ -1,0 +1,20 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "1.26.4",
+    "opencv-python": "4.10.0.84",
+    "scipy": "1.14.1",
+    "ultralytics": "8.3.0",
+    "torch": "2.5.1",
+    "torchvision": "0.20.1"
+  },
+  "resolved_device": "cpu",
+  "accelerator_available": false,
+  "device_error": null,
+  "missing_inputs": [
+    "data/kitti"
+  ],
+  "full_experiment_ready": false,
+  "message": "Для основного опыта нужны реальные KITTI, веса YOLOv8s COCO и DeblurGAN-v2. Для согласованного замера задержки нужен один доступный GPU любого совместимого производителя; CPU доступен для отдельных этапов и технических проверок."
+}

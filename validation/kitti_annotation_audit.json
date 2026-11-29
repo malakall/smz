@@ -1,0 +1,94 @@
+{
+  "scope": "Official KITTI annotations/calibration and train-only P2 pool; no detector measurements",
+  "scientific_result": false,
+  "sources": {
+    "labels_sha256": "4efc76220d867e1c31bb980bbf8cbc02599f02a9cb4350effa98dbb04aaed880",
+    "calib_sha256": "8f7777c2221d79fcb0303838d832311ad4d324c8b9d8243a8ec06952c72802bb"
+  },
+  "split_counts": {
+    "train": {
+      "frames": 3341,
+      "annotations": 22612,
+      "vehicle_annotations": 14535,
+      "evaluable": 7896,
+      "vehicle_without_blur_depth": 2
+    },
+    "val": {
+      "frames": 371,
+      "annotations": 2487,
+      "vehicle_annotations": 1607,
+      "evaluable": 855,
+      "vehicle_without_blur_depth": 0
+    },
+    "test": {
+      "frames": 3769,
+      "annotations": 26766,
+      "vehicle_annotations": 16608,
+      "evaluable": 8979,
+      "vehicle_without_blur_depth": 4
+    }
+  },
+  "retained_ignored_nonpositive_Z": [
+    {
+      "split": "train",
+      "frame_id": "002465",
+      "line": 1,
+      "kind": "Van",
+      "Z": -0.29,
+      "truncation": 1.0,
+      "ignore_box_retained": true
+    },
+    {
+      "split": "train",
+      "frame_id": "005029",
+      "line": 1,
+      "kind": "Car",
+      "Z": -0.18,
+      "truncation": 1.0,
+      "ignore_box_retained": true
+    },
+    {
+      "split": "test",
+      "frame_id": "000301",
+      "line": 2,
+      "kind": "Truck",
+      "Z": -0.16,
+      "truncation": 1.0,
+      "ignore_box_retained": true
+    },
+    {
+      "split": "test",
+      "frame_id": "002520",
+      "line": 2,
+      "kind": "Truck",
+      "Z": -3.55,
+      "truncation": 1.0,
+      "ignore_box_retained": true
+    },
+    {
+      "split": "test",
+      "frame_id": "003396",
+      "line": 2,
+      "kind": "Truck",
+      "Z": -1.87,
+      "truncation": 1.0,
+      "ignore_box_retained": true
+    },
+    {
+      "split": "test",
+      "frame_id": "004825",
+      "line": 10,
+      "kind": "Van",
+      "Z": -0.57,
+      "truncation": 1.0,
+      "ignore_box_retained": true
+    }
+  ],
+  "p2_train_pool": {
+    "count": 116264,
+    "min": 0,
+    "max": 1358,
+    "no_op_lengths": 14699,
+    "sha256": "3e90bcf802c63ee95f371c8210c4648a52b175a5607f815c2517eb51199d7302"
+  }
+}

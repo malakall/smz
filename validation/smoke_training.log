@@ -1,0 +1,242 @@
+Creating new Ultralytics Settings v0.0.6 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at '/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/ultralytics_settings/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0, name=B0_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      7360  ultralytics.nn.modules.block.C2f             [32, 32, 1, True]             
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  4                  -1  2     49664  ultralytics.nn.modules.block.C2f             [64, 64, 2, True]             
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  6                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    460288  ultralytics.nn.modules.block.C2f             [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1     37248  ultralytics.nn.modules.block.C2f             [192, 64, 1]                  
+ 16                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    123648  ultralytics.nn.modules.block.C2f             [192, 128, 1]                 
+ 19                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 22        [15, 18, 21]  1    430867  ultralytics.nn.modules.head.Detect           [1, [64, 128, 256]]           
+YOLOv8n summary: 249 layers, 2,690,403 parameters, 2,690,387 gradients, 6.9 GFLOPs
+
+Freezing layer 'model.22.dfl.conv.weight'
+
+train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train...:   0%|          | 0/14 [00:00<?, ?it/s]
+train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<00:00, 2761.36it/s]
+train: New cache created: /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache
+
+val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val...:   0%|          | 0/2 [00:00<?, ?it/s]
+val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<00:00, 3540.99it/s]
+val: New cache created: /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
+Image sizes 128 train, 128 val
+Using 0 dataloader workers
+Logging results to /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+  0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G       3.44      2.475      2.112          3        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      1.932      1.646      1.228          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      3.438      2.562      2.376          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      3.438      2.562      2.376          2        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
+        1/1         0G       2.59      2.067      1.789          6        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
+        1/1         0G      2.442      1.963      1.696          3        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
+        1/1         0G      2.041      1.733      1.417          2        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
+        1/1         0G       1.75      1.566      1.215          5        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
+        1/1         0G       1.75      1.566      1.215          5        128: 100%|██████████| 7/7 [00:00<00:00, 29.45it/s]
+        1/1         0G       1.75      1.566      1.215          5        128: 100%|██████████| 7/7 [00:00<00:00, 28.49it/s]
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  8.17it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  8.15it/s]
+                   all          2          2          0          0          0          0
+
+1 epochs completed in 0.000 hours.
+Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0/weights/last.pt, 5.6MB
+Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0/weights/best.pt, 5.6MB
+
+Validating /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.14 torch-2.5.1 CPU (arm64)
+YOLOv8n summary (fused): 186 layers, 2,684,563 parameters, 0 gradients, 6.8 GFLOPs
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 75.90it/s]
+                   all          2          2          0          0          0          0
+Speed: 0.0ms preprocess, 5.3ms inference, 0.0ms loss, 0.2ms postprocess per image
+engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0, name=P1_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      7360  ultralytics.nn.modules.block.C2f             [32, 32, 1, True]             
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  4                  -1  2     49664  ultralytics.nn.modules.block.C2f             [64, 64, 2, True]             
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  6                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    460288  ultralytics.nn.modules.block.C2f             [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1     37248  ultralytics.nn.modules.block.C2f             [192, 64, 1]                  
+ 16                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    123648  ultralytics.nn.modules.block.C2f             [192, 128, 1]                 
+ 19                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 22        [15, 18, 21]  1    430867  ultralytics.nn.modules.head.Detect           [1, [64, 128, 256]]           
+YOLOv8n summary: 249 layers, 2,690,403 parameters, 2,690,387 gradients, 6.9 GFLOPs
+
+Freezing layer 'model.22.dfl.conv.weight'
+
+train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+
+val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
+Image sizes 128 train, 128 val
+Using 0 dataloader workers
+Logging results to /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+  0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G       3.44      2.475      2.112          3        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      1.905      1.631      1.205          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      1.905      1.631      1.205          2        128:  29%|██▊       | 2/7 [00:00<00:00, 14.99it/s]
+        1/1         0G      2.807      2.203      1.984          2        128:  29%|██▊       | 2/7 [00:00<00:00, 14.99it/s]
+        1/1         0G      2.118      1.798      1.496          6        128:  29%|██▊       | 2/7 [00:00<00:00, 14.99it/s]
+        1/1         0G      2.118      1.798      1.496          6        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
+        1/1         0G      1.997       1.71      1.407          3        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
+        1/1         0G      1.667       1.52      1.175          2        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
+        1/1         0G      1.429      1.384      1.007          5        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
+        1/1         0G      1.429      1.384      1.007          5        128: 100%|██████████| 7/7 [00:00<00:00, 17.83it/s]
+        1/1         0G      1.429      1.384      1.007          5        128: 100%|██████████| 7/7 [00:00<00:00, 17.22it/s]
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 51.21it/s]
+                   all          2          2          0          0          0          0
+
+1 epochs completed in 0.000 hours.
+Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/last.pt, 5.6MB
+Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/best.pt, 5.6MB
+
+Validating /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.14 torch-2.5.1 CPU (arm64)
+YOLOv8n summary (fused): 186 layers, 2,684,563 parameters, 0 gradients, 6.8 GFLOPs
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 120.43it/s]
+                   all          2          2          0          0          0          0
+Speed: 0.0ms preprocess, 3.4ms inference, 0.0ms loss, 0.1ms postprocess per image
+engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0, name=P2_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      7360  ultralytics.nn.modules.block.C2f             [32, 32, 1, True]             
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  4                  -1  2     49664  ultralytics.nn.modules.block.C2f             [64, 64, 2, True]             
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  6                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    460288  ultralytics.nn.modules.block.C2f             [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1     37248  ultralytics.nn.modules.block.C2f             [192, 64, 1]                  
+ 16                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    123648  ultralytics.nn.modules.block.C2f             [192, 128, 1]                 
+ 19                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 22        [15, 18, 21]  1    430867  ultralytics.nn.modules.head.Detect           [1, [64, 128, 256]]           
+YOLOv8n summary: 249 layers, 2,690,403 parameters, 2,690,387 gradients, 6.9 GFLOPs
+
+Freezing layer 'model.22.dfl.conv.weight'
+
+train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+
+val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
+Image sizes 128 train, 128 val
+Using 0 dataloader workers
+Logging results to /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+  0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      3.416       2.46      2.096          3        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G       1.83      1.575      1.147          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      3.326      2.488       2.29          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      3.326      2.488       2.29          2        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
+        1/1         0G      2.505      2.011      1.723          6        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
+        1/1         0G      2.288      1.878      1.579          3        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
+        1/1         0G      1.912      1.662      1.319          2        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
+        1/1         0G      1.912      1.662      1.319          2        128:  86%|████████▌ | 6/7 [00:00<00:00, 24.97it/s]
+        1/1         0G      1.639      1.506      1.131          5        128:  86%|████████▌ | 6/7 [00:00<00:00, 24.97it/s]
+        1/1         0G      1.639      1.506      1.131          5        128: 100%|██████████| 7/7 [00:00<00:00, 24.93it/s]
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 143.68it/s]
+                   all          2          2          0          0          0          0
+
+1 epochs completed in 0.000 hours.
+Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0/weights/last.pt, 5.6MB
+Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0/weights/best.pt, 5.6MB
+
+Validating /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.14 torch-2.5.1 CPU (arm64)
+YOLOv8n summary (fused): 186 layers, 2,684,563 parameters, 0 gradients, 6.8 GFLOPs
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 121.67it/s]
+                   all          2          2          0          0          0          0
+Speed: 0.0ms preprocess, 3.4ms inference, 0.0ms loss, 0.1ms postprocess per image
+{
+  "status": "synthetic_smoke",
+  "checks": [
+    "KITTI parsing",
+    "disjoint train/val/test",
+    "training-only length pool",
+    "three deterministic test conditions",
+    "matching and aggregate recall",
+    "one-epoch CPU training of B0/P1/P2 and 18 evaluation files"
+  ],
+  "fixture_counts": {
+    "source_train": 16,
+    "train": 14,
+    "val": 2,
+    "test": 6
+  },
+  "scientific_result": false,
+  "note": "Technical validation only: artificial images, random YOLOv8n initialization, one seed/epoch. This does not test H1/H2/H3 and is not a KITTI result."
+}

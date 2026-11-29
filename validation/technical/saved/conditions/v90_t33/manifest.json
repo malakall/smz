@@ -1,0 +1,24 @@
+{
+  "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+  "dataset_sha256": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1",
+  "speed_kmh": 90,
+  "exposure_ms": 33,
+  "corruption_seed": 2026,
+  "status": "synthetic_smoke",
+  "frame_ids": [
+    "000016",
+    "000017",
+    "000018",
+    "000019",
+    "000020",
+    "000021"
+  ],
+  "image_sha256": {
+    "000016": "16fe9730ac515547a30b3850a30c721dd31adffb38342e9ebf6d4f791884ed09",
+    "000017": "e1b80b43a660a56ac3d73ddeca91fdea4dc13cc2fe609555ee04f803e1aa0142",
+    "000018": "fc0d61b23e009f1ca453a1d905eb67aa94c31a1caf70849ba88cb8a353e38314",
+    "000019": "18b32a25f04367b41530c4fb5aabd3719acf8428b6479398143115bcf0b041f2",
+    "000020": "1181dcd1a78405b41a483e1ac13fb76e6be5dc59262a174a1bfbe05886f0f118",
+    "000021": "515821c6a49148dc3b08a3434f145bfdf433a4daef4818b597d751f334b7ce2a"
+  }
+}

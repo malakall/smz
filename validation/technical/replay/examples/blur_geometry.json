@@ -1,0 +1,93 @@
+[
+  {
+    "case": "Rightward",
+    "direction": 1,
+    "lengths_px": [
+      24
+    ],
+    "frame_width": 68,
+    "support_x_half_open": [
+      12,
+      50
+    ],
+    "original_and_evaluation_boxes": [
+      [
+        12,
+        12,
+        27,
+        37
+      ]
+    ],
+    "TP_for_original_boxes": 1
+  },
+  {
+    "case": "Leftward",
+    "direction": -1,
+    "lengths_px": [
+      24
+    ],
+    "frame_width": 68,
+    "support_x_half_open": [
+      5,
+      43
+    ],
+    "original_and_evaluation_boxes": [
+      [
+        28,
+        12,
+        43,
+        37
+      ]
+    ],
+    "TP_for_original_boxes": 1
+  },
+  {
+    "case": "Clipped at right edge",
+    "direction": 1,
+    "lengths_px": [
+      24
+    ],
+    "frame_width": 68,
+    "support_x_half_open": [
+      53,
+      68
+    ],
+    "original_and_evaluation_boxes": [
+      [
+        53,
+        12,
+        66,
+        37
+      ]
+    ],
+    "TP_for_original_boxes": 1
+  },
+  {
+    "case": "Far trail behind sharp near car",
+    "direction": 1,
+    "lengths_px": [
+      12,
+      0
+    ],
+    "frame_width": 68,
+    "support_x_half_open": [
+      16,
+      37
+    ],
+    "original_and_evaluation_boxes": [
+      [
+        16,
+        12,
+        26,
+        37
+      ],
+      [
+        31,
+        12,
+        43,
+        37
+      ]
+    ],
+    "TP_for_original_boxes": 2
+  }
+]

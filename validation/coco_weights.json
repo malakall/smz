@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "Official COCO initial-weight availability and architecture check; no training or KITTI evaluation",
+  "loader": "ultralytics.YOLO('yolov8s.pt')",
+  "ultralytics_version": "8.3.0",
+  "official_asset_url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolov8s.pt",
+  "weights_path": "/Users/enterxx/Desktop/university/4course/smz/yolov8s.pt",
+  "bytes": 22588772,
+  "sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+  "classes": 80,
+  "architecture": "YOLOv8s",
+  "depth_multiple": 0.33,
+  "width_multiple": 0.5,
+  "parameter_count": 11166560,
+  "architecture_note": "Official checkpoint uses the older explicit depth/width YAML format rather than a scale key"
+}

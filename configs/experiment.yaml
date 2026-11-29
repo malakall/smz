@@ -1,0 +1,54 @@
+dataset:
+  root: data/kitti
+  train_ids: splits/chen_train.txt
+  test_ids: splits/chen_test.txt
+  prepared: artifacts/prepared
+  validation_fraction: 0.1
+  split_seed: 0
+  strict_counts: true
+experiment:
+  output: artifacts/experiment
+  status: research
+  seeds: [0, 1, 2]
+  speeds_kmh: [0, 15, 30, 45, 60, 90, 120]
+  exposures_ms: [20, 33]
+  corruption_seed: 2026
+  augmentation_probability: 0.5
+  length_pool_samples: 8
+training:
+  model: yolov8s.pt
+  imgsz: 640
+  batch: 16
+  epochs: 50
+  patience: 10
+  optimizer: SGD
+  lr0: 0.01
+  lrf: 0.01
+  momentum: 0.937
+  weight_decay: 0.0005
+  warmup_epochs: 3.0
+  hsv_h: 0.015
+  hsv_s: 0.7
+  hsv_v: 0.4
+  translate: 0.1
+  scale: 0.5
+  fliplr: 0.5
+  mosaic: 1.0
+  close_mosaic: 10
+  device: auto
+  workers: 0
+  amp: false
+evaluation:
+  confidence: 0.25
+  ap_confidence: 0.001
+  nms_iou: 0.7
+  iou_thresholds: [0.5, 0.7]
+  device: auto
+  bootstrap_replicates: 1000
+  bootstrap_seed: 0
+benchmark:
+  warmup: 10
+  repeats: 5
+deblurring:
+  repository: external/DeblurGANv2
+  weights: weights/fpn_inception.h5

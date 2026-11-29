@@ -1,0 +1,76 @@
+# Данные, модели и результаты локальных запусков
+/data/
+/artifacts/
+/runs/
+/weights/
+/external/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.onnx
+*.engine
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# Окружение, сборка и кеши
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/.eggs/
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+/htmlcov/
+/coverage.xml
+
+# Ключи и локальные настройки
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+.idea/
+.vscode/
+
+# Временные файлы
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+# Материалы для отправки отдельно от репозитория
+*.docx
+/docs/archive/
+/docs/MESSAGE_TO_TEACHER.md
+/docs/AUDIT.md
+/docs/REQUIREMENTS_TRACEABILITY.md
+/validation/document_check.json
+
+# Сохранённый журнал проверки нужен для воспроизведения
+*.log
+!/validation/smoke_training.log

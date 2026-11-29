@@ -1,0 +1,171 @@
+{
+  "cases": [
+    {
+      "case": "priority_and_duplicate",
+      "boxes": [
+        [
+          10,
+          10,
+          40,
+          40
+        ],
+        [
+          10,
+          10,
+          40,
+          40
+        ]
+      ],
+      "scores": [
+        0.9,
+        0.8
+      ],
+      "result": {
+        "TP": 1,
+        "FP": 1,
+        "FN": 0,
+        "N": 1,
+        "precision": 0.5,
+        "recall": 1.0,
+        "ignored_predictions": 0,
+        "per_object": [
+          {
+            "index": 0,
+            "depth": 10.0,
+            "detected": true
+          }
+        ],
+        "ranked": [
+          {
+            "score": 0.9,
+            "tp": 1,
+            "fp": 0
+          },
+          {
+            "score": 0.8,
+            "tp": 0,
+            "fp": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": "covered_by_large_dontcare",
+      "boxes": [
+        [
+          10,
+          10,
+          30,
+          30
+        ]
+      ],
+      "scores": [
+        0.9
+      ],
+      "result": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "N": 0,
+        "precision": 0.0,
+        "recall": null,
+        "ignored_predictions": 0,
+        "per_object": [],
+        "ranked": [
+          {
+            "score": 0.9,
+            "tp": 0,
+            "fp": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": "matching_dontcare",
+      "boxes": [
+        [
+          10,
+          10,
+          40,
+          40
+        ],
+        [
+          10,
+          10,
+          40,
+          40
+        ]
+      ],
+      "scores": [
+        0.9,
+        0.8
+      ],
+      "result": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 0,
+        "N": 0,
+        "precision": 0.0,
+        "recall": null,
+        "ignored_predictions": 2,
+        "per_object": [],
+        "ranked": []
+      }
+    },
+    {
+      "case": "empty_annotation",
+      "boxes": [
+        [
+          10,
+          10,
+          30,
+          30
+        ]
+      ],
+      "scores": [
+        0.8
+      ],
+      "result": {
+        "TP": 0,
+        "FP": 1,
+        "FN": 0,
+        "N": 0,
+        "precision": 0.0,
+        "recall": null,
+        "ignored_predictions": 0,
+        "per_object": [],
+        "ranked": [
+          {
+            "score": 0.8,
+            "tp": 0,
+            "fp": 1
+          }
+        ]
+      }
+    },
+    {
+      "case": "no_detections",
+      "boxes": [],
+      "scores": [],
+      "result": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "N": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "ignored_predictions": 0,
+        "per_object": [
+          {
+            "index": 0,
+            "depth": 10.0,
+            "detected": false
+          }
+        ],
+        "ranked": []
+      }
+    }
+  ],
+  "large_dontcare_iou": 0.04,
+  "large_dontcare_prediction_coverage": 1.0
+}

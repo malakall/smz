@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "matched_files": 18,
+  "evaluations": [
+    {
+      "method": "B0",
+      "seed": 0,
+      "speed_kmh": 0,
+      "exposure_ms": 0,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "B0",
+      "seed": 0,
+      "speed_kmh": 0,
+      "exposure_ms": 0,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "B0",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "B0",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "B0",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 33,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "B0",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 33,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "speed_kmh": 0,
+      "exposure_ms": 0,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "speed_kmh": 0,
+      "exposure_ms": 0,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 33,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 33,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "speed_kmh": 0,
+      "exposure_ms": 0,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "speed_kmh": 0,
+      "exposure_ms": 0,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "iou": 0.7,
+      "frames": 6
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 33,
+      "iou": 0.5,
+      "frames": 6
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "speed_kmh": 90,
+      "exposure_ms": 33,
+      "iou": 0.7,
+      "frames": 6
+    }
+  ]
+}

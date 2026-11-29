@@ -1,0 +1,92 @@
+{
+  "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+  "config": {
+    "dataset": {
+      "root": "/Users/enterxx/Desktop/university/4course/smz/validation/technical/input/kitti",
+      "train_ids": "/Users/enterxx/Desktop/university/4course/smz/validation/technical/input/train.txt",
+      "test_ids": "/Users/enterxx/Desktop/university/4course/smz/validation/technical/input/test.txt",
+      "prepared": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared",
+      "validation_fraction": 0.1,
+      "split_seed": 0,
+      "strict_counts": false
+    },
+    "experiment": {
+      "output": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run",
+      "status": "synthetic_smoke",
+      "seeds": [
+        0
+      ],
+      "speeds_kmh": [
+        0,
+        90
+      ],
+      "exposures_ms": [
+        20,
+        33
+      ],
+      "corruption_seed": 2026,
+      "augmentation_probability": 0.5,
+      "length_pool_samples": 8
+    },
+    "training": {
+      "model": "yolov8n.yaml",
+      "imgsz": 128,
+      "batch": 2,
+      "epochs": 1,
+      "patience": 10,
+      "optimizer": "SGD",
+      "lr0": 0.01,
+      "lrf": 0.01,
+      "momentum": 0.937,
+      "weight_decay": 0.0005,
+      "warmup_epochs": 0.0,
+      "hsv_h": 0.015,
+      "hsv_s": 0.7,
+      "hsv_v": 0.4,
+      "translate": 0.1,
+      "scale": 0.5,
+      "fliplr": 0.5,
+      "mosaic": 1.0,
+      "close_mosaic": 0,
+      "device": "cpu",
+      "workers": 0,
+      "amp": false,
+      "pretrained": false
+    },
+    "evaluation": {
+      "confidence": 0.25,
+      "ap_confidence": 0.001,
+      "nms_iou": 0.7,
+      "iou_thresholds": [
+        0.5,
+        0.7
+      ],
+      "device": "cpu",
+      "bootstrap_replicates": 1000,
+      "bootstrap_seed": 0
+    },
+    "benchmark": {
+      "warmup": 10,
+      "repeats": 5
+    },
+    "deblurring": {
+      "repository": "external/DeblurGANv2",
+      "weights": "weights/fpn_inception.h5"
+    },
+    "_config_path": "/Users/enterxx/Desktop/university/4course/smz/configs/experiment.yaml"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "1.26.4",
+      "opencv-python": "4.10.0.84",
+      "scipy": "1.14.1",
+      "ultralytics": "8.3.0",
+      "torch": "2.5.1",
+      "torchvision": "0.20.1"
+    }
+  },
+  "dataset_sha256": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1",
+  "status": "synthetic_smoke"
+}

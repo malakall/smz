@@ -1,0 +1,9 @@
+{
+  "best": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/best.pt",
+  "weights_sha256": "6a8341026dbb6e7abc55b62a6ccb8cdd0361b6fb9f5cf1e59d0aa1a4a1db2161",
+  "method": "P1",
+  "seed": 0,
+  "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+  "dataset_sha256": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1",
+  "status": "synthetic_smoke"
+}

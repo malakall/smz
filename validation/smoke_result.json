@@ -1,0 +1,21 @@
+{
+  "status": "synthetic_smoke",
+  "checks": [
+    "KITTI parsing",
+    "disjoint train/val/test",
+    "training-only length pool",
+    "three deterministic test conditions",
+    "matching and aggregate recall",
+    "one-epoch CPU training of B0/P1/P2 and 18 evaluation files",
+    "Five CPU timing passes for each of B0/P1/P2 on the synthetic input."
+  ],
+  "fixture_counts": {
+    "source_train": 16,
+    "train": 14,
+    "val": 2,
+    "test": 6
+  },
+  "scientific_result": false,
+  "note": "Technical validation only: artificial images, random YOLOv8n initialization, one seed/epoch. This does not test H1/H2/H3 and is not a KITTI result.",
+  "audit_date": "2026-11-29"
+}

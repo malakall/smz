@@ -1,0 +1,950 @@
+{
+  "schema_version": 2,
+  "status": "incomplete",
+  "data_status": "synthetic_smoke",
+  "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+  "test_manifest_hash": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1",
+  "evaluation_count": 9,
+  "expected_seeds": [
+    0
+  ],
+  "bootstrap_replicates": 1000,
+  "resampling_unit": "synthetic_group",
+  "resampling_groups": 3,
+  "cluster_test": {
+    "method": "two-sided paired group sign flips",
+    "randomizations": 8,
+    "exhaustive": true
+  },
+  "hypotheses": {
+    "H1": {
+      "status": "synthetic_only"
+    },
+    "H2": {
+      "status": "synthetic_only",
+      "clean_AP50": {
+        "effect": 0.0,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "margin": -0.01,
+        "replicates": 1000,
+        "valid_replicates": 1000,
+        "by_seed_effect": [
+          0.0
+        ],
+        "status": "noninferior"
+      }
+    },
+    "H3": {
+      "status": "synthetic_only"
+    }
+  },
+  "comparisons": [
+    {
+      "hypothesis": "H1",
+      "label": "H1: B0(0) - B0(90), t=20",
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "threshold": 0.1,
+      "baseline_recall": 0.0,
+      "proposed_recall": 0.0,
+      "effect": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "replicates": 1000,
+      "valid_replicates": 1000,
+      "training_runs": 1,
+      "by_seed": [
+        {
+          "seed": 0,
+          "effect": 0.0,
+          "cluster_p_value": 1.0,
+          "object_mcnemar": {
+            "lost": 0,
+            "gained": 0,
+            "both_found": 0,
+            "both_missed": 6,
+            "p_value": 1.0
+          },
+          "p_holm": 1.0
+        }
+      ],
+      "meets_threshold": false,
+      "positive_ci": false,
+      "all_seeds_significant": false,
+      "status": "synthetic_only"
+    },
+    {
+      "hypothesis": "H2",
+      "label": "H2: P1(90) - B0(90), t=20",
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "threshold": 0.05,
+      "baseline_recall": 0.0,
+      "proposed_recall": 0.0,
+      "effect": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "replicates": 1000,
+      "valid_replicates": 1000,
+      "training_runs": 1,
+      "by_seed": [
+        {
+          "seed": 0,
+          "effect": 0.0,
+          "cluster_p_value": 1.0,
+          "object_mcnemar": {
+            "lost": 0,
+            "gained": 0,
+            "both_found": 0,
+            "both_missed": 6,
+            "p_value": 1.0
+          },
+          "p_holm": 1.0
+        }
+      ],
+      "meets_threshold": false,
+      "positive_ci": false,
+      "all_seeds_significant": false,
+      "status": "synthetic_only"
+    },
+    {
+      "hypothesis": "H3_P2",
+      "label": "H3_P2: P1(90) - P2(90), t=20",
+      "speed_kmh": 90,
+      "exposure_ms": 20,
+      "threshold": 0.02,
+      "baseline_recall": 0.0,
+      "proposed_recall": 0.0,
+      "effect": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "replicates": 1000,
+      "valid_replicates": 1000,
+      "training_runs": 1,
+      "by_seed": [
+        {
+          "seed": 0,
+          "effect": 0.0,
+          "cluster_p_value": 1.0,
+          "object_mcnemar": {
+            "lost": 0,
+            "gained": 0,
+            "both_found": 0,
+            "both_missed": 6,
+            "p_value": 1.0
+          },
+          "p_holm": 1.0
+        }
+      ],
+      "meets_threshold": false,
+      "positive_ci": false,
+      "all_seeds_significant": false,
+      "status": "synthetic_only"
+    }
+  ],
+  "missing": [
+    {
+      "comparison": "Условие B0, v=15, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=15, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=30, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=30, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=45, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=45, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=60, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=60, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=120, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие B0, v=120, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=15, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=15, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=30, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=30, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=45, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=45, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=60, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=60, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=120, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P1, v=120, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=15, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=15, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=30, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=30, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=45, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=45, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=60, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=60, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=120, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P2, v=120, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=0, t=0",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=15, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=15, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=30, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=30, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=45, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=45, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=60, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=60, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=90, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=90, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=120, t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "Условие P3, v=120, t=33",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H2: P1(60) - B0(60), t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H2: P1(120) - B0(120), t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H3_P2: P1(60) - P2(60), t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H3_P2: P1(120) - P2(120), t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H3_P3: P1(60) - P3(60), t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H3_P3: P1(90) - P3(90), t=20",
+      "missing_seeds": [
+        0
+      ]
+    },
+    {
+      "comparison": "H3_P3: P1(120) - P3(120), t=20",
+      "missing_seeds": [
+        0
+      ]
+    }
+  ],
+  "summary_rows": [
+    {
+      "method": "B0",
+      "speed_kmh": 0.0,
+      "exposure_ms": 0.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "B0",
+      "speed_kmh": 90.0,
+      "exposure_ms": 20.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "B0",
+      "speed_kmh": 90.0,
+      "exposure_ms": 33.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "P1",
+      "speed_kmh": 0.0,
+      "exposure_ms": 0.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "P1",
+      "speed_kmh": 90.0,
+      "exposure_ms": 20.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "P1",
+      "speed_kmh": 90.0,
+      "exposure_ms": 33.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "P2",
+      "speed_kmh": 0.0,
+      "exposure_ms": 0.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "P2",
+      "speed_kmh": 90.0,
+      "exposure_ms": 20.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    },
+    {
+      "method": "P2",
+      "speed_kmh": 90.0,
+      "exposure_ms": 33.0,
+      "seeds": [
+        0
+      ],
+      "recall_mean": 0.0,
+      "recall_std": null,
+      "AP50_mean": 0.0,
+      "AP50_std": null,
+      "precision_mean": 0.0,
+      "precision_std": null,
+      "N": 6,
+      "by_distance": {
+        "0-20": {
+          "N": 4,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "20-40": {
+          "N": 2,
+          "recall_mean": 0.0,
+          "recall_std": null
+        },
+        "40+": {
+          "N": 0,
+          "recall_mean": null,
+          "recall_std": null
+        }
+      },
+      "latency": []
+    }
+  ],
+  "latency_rows": [
+    {
+      "method": "B0",
+      "seed": 0,
+      "condition": "clean",
+      "warmup": 10,
+      "repeats": 5,
+      "batch": 1,
+      "precision": "FP32",
+      "device": "cpu",
+      "scope": "per-frame preprocessing, device transfers, model forward, NMS and output transfer; disk I/O and model loading excluded",
+      "passes": [
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 3.02056265839686,
+          "total_ms": 3.02056265839686
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.8880208459061882,
+          "total_ms": 2.8880208459061882
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.919354126788676,
+          "total_ms": 2.919354126788676
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 3.0506389836470285,
+          "total_ms": 3.0506389836470285
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.9690414667129517,
+          "total_ms": 2.9690414667129517
+        }
+      ],
+      "median_ms": {
+        "deblur_ms": 0.0,
+        "detector_ms": 2.9690414667129517,
+        "total_ms": 2.9690414667129517
+      },
+      "environment": {
+        "python": "3.12.14",
+        "platform": "macOS-26.2-arm64-arm-64bit",
+        "packages": {
+          "numpy": "1.26.4",
+          "opencv-python": "4.10.0.84",
+          "scipy": "1.14.1",
+          "ultralytics": "8.3.0",
+          "torch": "2.5.1",
+          "torchvision": "0.20.1"
+        }
+      },
+      "status": "synthetic_smoke",
+      "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+      "test_manifest_hash": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1"
+    },
+    {
+      "method": "P1",
+      "seed": 0,
+      "condition": "clean",
+      "warmup": 10,
+      "repeats": 5,
+      "batch": 1,
+      "precision": "FP32",
+      "device": "cpu",
+      "scope": "per-frame preprocessing, device transfers, model forward, NMS and output transfer; disk I/O and model loading excluded",
+      "passes": [
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.9753195315909884,
+          "total_ms": 2.9753195315909884
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.9588474814469614,
+          "total_ms": 2.9588474814469614
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.891395842501273,
+          "total_ms": 2.891395842501273
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.9106318640212216,
+          "total_ms": 2.9106318640212216
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.8993681577655175,
+          "total_ms": 2.8993681577655175
+        }
+      ],
+      "median_ms": {
+        "deblur_ms": 0.0,
+        "detector_ms": 2.9106318640212216,
+        "total_ms": 2.9106318640212216
+      },
+      "environment": {
+        "python": "3.12.14",
+        "platform": "macOS-26.2-arm64-arm-64bit",
+        "packages": {
+          "numpy": "1.26.4",
+          "opencv-python": "4.10.0.84",
+          "scipy": "1.14.1",
+          "ultralytics": "8.3.0",
+          "torch": "2.5.1",
+          "torchvision": "0.20.1"
+        }
+      },
+      "status": "synthetic_smoke",
+      "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+      "test_manifest_hash": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1"
+    },
+    {
+      "method": "P2",
+      "seed": 0,
+      "condition": "clean",
+      "warmup": 10,
+      "repeats": 5,
+      "batch": 1,
+      "precision": "FP32",
+      "device": "cpu",
+      "scope": "per-frame preprocessing, device transfers, model forward, NMS and output transfer; disk I/O and model loading excluded",
+      "passes": [
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 2.9806041857227683,
+          "total_ms": 2.9806041857227683
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 3.6144581778595843,
+          "total_ms": 3.6144581778595843
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 3.1742986563282707,
+          "total_ms": 3.1742986563282707
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 3.1750486426365874,
+          "total_ms": 3.1750486426365874
+        },
+        {
+          "frames": 6,
+          "deblur_ms": 0.0,
+          "detector_ms": 3.0918609894191227,
+          "total_ms": 3.0918609894191227
+        }
+      ],
+      "median_ms": {
+        "deblur_ms": 0.0,
+        "detector_ms": 3.1742986563282707,
+        "total_ms": 3.1742986563282707
+      },
+      "environment": {
+        "python": "3.12.14",
+        "platform": "macOS-26.2-arm64-arm-64bit",
+        "packages": {
+          "numpy": "1.26.4",
+          "opencv-python": "4.10.0.84",
+          "scipy": "1.14.1",
+          "ultralytics": "8.3.0",
+          "torch": "2.5.1",
+          "torchvision": "0.20.1"
+        }
+      },
+      "status": "synthetic_smoke",
+      "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+      "test_manifest_hash": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1"
+    }
+  ],
+  "notes": [
+    "Пороговые эффекты и гипотезы проверяются при экспозиции 20 мс; условия 33 мс представлены описательно.",
+    "H2 и H3 должны выполняться отдельно при каждой скорости 60, 90 и 120 км/ч.",
+    "В каждом seed поправка Холма отдельно охватывает H1 (один тест), H2 (три скорости), P1−P2 (три скорости) и P1−P3 (три скорости). Она применяется к двусторонним p перестановки знаков целых поездок.",
+    "Парный бутстреп использует одинаковые выборки целых исходных поездок для всех сравнений, методов, условий и seed. В технической проверке используются указанные искусственные группы или кадры.",
+    "Интервал бутстрепа условен на трёх обученных моделях и не охватывает всю вариативность обучения.",
+    "Объектный Мак-Немар служит диагностикой. Подтверждение требует положительного эффекта и кластерной значимости в каждом seed, положительной нижней границы ДИ среднего эффекта и достижения практического порога точечной оценкой.",
+    "Положительная нижняя граница ДИ для Recall не означает достижения практического порога всей доверительной областью.",
+    "Для H2 на резких кадрах нижняя граница парного 95 % ДИ разности AP50 должна быть не ниже −1 п. п. AP50 заново считается по общему ранжированию с кратностью каждого выбранного кадра.",
+    "Статистическая незначимость означает отсутствие достаточных оснований для подтверждения, а не доказательство отсутствия эффекта.",
+    "Численные результаты отражают только переданные файлы оценивания; синтетический smoke-тест не является исследовательским экспериментом KITTI."
+  ]
+}

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=75,<76"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vehicle-motion-blur"
+version = "0.1.0"
+description = "Эксперимент с управляемым размытием машин на кадрах KITTI"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "numpy==1.26.4", "opencv-python==4.10.0.84", "PyYAML==6.0.2",
+  "scipy==1.14.1", "matplotlib==3.9.2", "Pillow==11.0.0",
+  "torch==2.5.1", "torchvision==0.20.1", "ultralytics==8.3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3", "ruff==0.7.1"]
+deblur = ["pretrainedmodels==0.7.4", "torchsummary==1.5.1", "six==1.16.0"]
+
+[project.scripts]
+motion-blur = "motion_blur.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["integration: проверка с PyTorch и Ultralytics"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
