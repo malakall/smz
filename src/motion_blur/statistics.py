@@ -260,6 +260,8 @@ def analyze_experiment(
             continue
         if float(record.get("iou_threshold", 0.5)) != 0.5:
             continue
+        if record.get("status") == "resource_pilot":
+            raise ValueError("Resource pilot evaluations cannot be used to test H1–H3")
         if record.get("status") not in {"research", "synthetic_smoke"}:
             raise ValueError(f"Missing or invalid research/synthetic status in {path}")
         if record["status"] == "synthetic_smoke" and not allow_synthetic:

@@ -17,5 +17,5 @@
   },
   "scientific_result": false,
   "note": "Technical validation only: artificial images, random YOLOv8n initialization, one seed/epoch. This does not test H1/H2/H3 and is not a KITTI result.",
-  "audit_date": "2026-11-29"
+  "audit_date": "2026-12-01"
 }

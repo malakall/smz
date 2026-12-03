@@ -3,7 +3,7 @@ from dataclasses import dataclass
 import numpy as np
 import pytest
 
-from motion_blur.metrics import average_precision, evaluate_frame, summarize_frames
+from motion_blur.metrics import RankedAP, average_precision, evaluate_frame, summarize_frames
 
 
 @dataclass
@@ -53,6 +53,22 @@ def test_coco_101_point_ap_for_one_of_two_objects():
     result = evaluate_frame([Object(0, (0, 0, 30, 30)), Object(1, (50, 50, 80, 80))], np.array([[0, 0, 30, 30]]), np.array([0.9]))
     # При Recall от 0 до 0,50 включительно precision равен 1.
     assert average_precision([result]) == pytest.approx(51 / 101)
+
+
+def test_equal_scores_are_one_threshold_even_when_a_frame_is_repeated():
+    tp = {"score": 0.5, "tp": 1, "fp": 0}
+    fp = {"score": 0.5, "tp": 0, "fp": 1}
+    row = {"N": 1, "ranked": [tp, fp]}
+    reversed_row = {"N": 1, "ranked": [fp, tp]}
+    assert average_precision([row]) == 0.5
+    assert average_precision([reversed_row]) == 0.5
+    assert RankedAP([row]).compute(np.array([2])) == average_precision([row, row]) == 0.5
+
+
+def test_equal_scores_use_frame_multiplicity_across_frames():
+    frame_tp = {"N": 1, "ranked": [{"score": 0.5, "tp": 1, "fp": 0}]}
+    frame_fp = {"N": 0, "ranked": [{"score": 0.5, "tp": 0, "fp": 1}]}
+    assert RankedAP([frame_fp, frame_tp]).compute(np.array([1, 2])) == pytest.approx(2 / 3)
 
 
 def test_recall_is_micro_averaged_and_distance_boundaries_are_disjoint():

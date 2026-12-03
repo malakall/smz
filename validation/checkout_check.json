@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-01",
+  "status": "passed_with_windows_git_settings_on_macos",
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "git": "git version 2.50.1 (Apple Git-155)",
+  "method": "Clean local clone of the base commit, separate staging index with the proposed changes, then fresh checkout-index.",
+  "base_commit": "cafab5c645cc5f9fe86db20ec9e0a2075248f6d1",
+  "core_autocrlf": true,
+  "core_symlinks": false,
+  "raw_frame_map": {
+    "eol": "lf",
+    "sha256": "5a7e7bb84739239715f320b3e1f23222d1d53414ba1a8fa8d105900ae6d216a4",
+    "rows": 7481
+  },
+  "split_audit": {
+    "official_devkit_match": true,
+    "frame_counts": {
+      "train": 3341,
+      "val": 371,
+      "test": 3769
+    },
+    "drive_counts": {
+      "train": 96,
+      "val": 55,
+      "test": 45
+    }
+  },
+  "symlink_denied_regression": "passed",
+  "native_windows_run": "pending",
+  "workflow": ".github/workflows/windows-check.yml",
+  "native_macos_gpu_pilot": {
+    "status": "passed_gpu",
+    "hardware": "Apple M4",
+    "device": "mps",
+    "pilot_protocol_hash": "edaf896cc95cb5213f9bdc7b96dcc0455c670e2bdb2e0d7417b803ca39ebddc9",
+    "dataset_sha256": "c30e37f74add41ac4ca1afec13196bf17e1a675e58486b737c6c50bf31bcda8d",
+    "input_weights_sha256": {
+      "yolov8s_sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+      "fpn_inception_sha256": "0ab85a0419534bca6c8bee65eff3c163313e647b4577d493d679aa31169b0eea",
+      "fpn_source_sha256": "baf7f973519c30644e6ba0f95ef73376963991c34bfc533e32dcc94fe15e51a0"
+    },
+    "training_methods": [
+      "B0",
+      "P1",
+      "P2"
+    ],
+    "training_batches": [
+      3,
+      3,
+      3
+    ],
+    "metric_files": 16
+  },
+  "recheck_2026_12_03": {
+    "tests_from_archive": 142,
+    "tests_with_windows_git_settings_on_macos": 76,
+    "source_and_document_hashes_match_after_checkout": true,
+    "synthetic_smoke": "passed",
+    "synthetic_metric_files_replayed": 18,
+    "official_annotations_and_calibration_match": true,
+    "kitti_gpu_pilot_from_archive": "passed",
+    "kitti_metric_files_replayed_per_run": 16,
+    "pilot_latency": {
+      "methods": [
+        "B0",
+        "P3"
+      ],
+      "warmup": 10,
+      "repeats": 5,
+      "frames_per_pass": 6,
+      "status": "passed"
+    }
+  }
+}

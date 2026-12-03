@@ -1,0 +1,11 @@
+# Байты исходников и входных таблиц входят в контрольные суммы.
+.gitattributes text eol=lf
+*.py text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.ipynb text eol=lf
+splits/README.md text eol=lf

@@ -12,41 +12,41 @@
     {
       "frames": 6,
       "deblur_ms": 0.0,
-      "detector_ms": 3.02056265839686,
-      "total_ms": 3.02056265839686
+      "detector_ms": 2.8156456537544727,
+      "total_ms": 2.8156456537544727
     },
     {
       "frames": 6,
       "deblur_ms": 0.0,
-      "detector_ms": 2.8880208459061882,
-      "total_ms": 2.8880208459061882
+      "detector_ms": 2.7966320049017668,
+      "total_ms": 2.7966320049017668
     },
     {
       "frames": 6,
       "deblur_ms": 0.0,
-      "detector_ms": 2.919354126788676,
-      "total_ms": 2.919354126788676
+      "detector_ms": 2.790631823396931,
+      "total_ms": 2.790631823396931
     },
     {
       "frames": 6,
       "deblur_ms": 0.0,
-      "detector_ms": 3.0506389836470285,
-      "total_ms": 3.0506389836470285
+      "detector_ms": 2.7901876407365003,
+      "total_ms": 2.7901876407365003
     },
     {
       "frames": 6,
       "deblur_ms": 0.0,
-      "detector_ms": 2.9690414667129517,
-      "total_ms": 2.9690414667129517
+      "detector_ms": 2.782381857590129,
+      "total_ms": 2.782381857590129
     }
   ],
   "median_ms": {
     "deblur_ms": 0.0,
-    "detector_ms": 2.9690414667129517,
-    "total_ms": 2.9690414667129517
+    "detector_ms": 2.790631823396931,
+    "total_ms": 2.790631823396931
   },
   "environment": {
-    "python": "3.12.14",
+    "python": "3.12.16",
     "platform": "macOS-26.2-arm64-arm-64bit",
     "packages": {
       "numpy": "1.26.4",
@@ -58,6 +58,6 @@
     }
   },
   "status": "synthetic_smoke",
-  "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+  "protocol_hash": "6b009142695195a304d30d2e6eca90b3d4657a3f3c3284ded7e7afd98e86078f",
   "test_manifest_hash": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1"
 }

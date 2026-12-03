@@ -74,7 +74,10 @@ def test_repointing_a_prepared_image_is_detected(tmp_path):
     first, second = manifest["ids"]["train"][:2]
     image = tmp_path / "prepared/images/train" / f"{first}.png"
     image.unlink()
-    image.symlink_to(tmp_path / "kitti/training/image_2" / f"{second}.png")
+    try:
+        image.symlink_to(tmp_path / "kitti/training/image_2" / f"{second}.png")
+    except OSError as exc:
+        pytest.skip(f"Среда запрещает создание символьных ссылок: {exc}")
     with pytest.raises(ValueError, match="Prepared image"):
         prepared_manifest(cfg)
 

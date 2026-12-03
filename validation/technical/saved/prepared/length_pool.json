@@ -2,7 +2,7 @@
   "format_version": 1,
   "seed": 0,
   "samples_per_object": 8,
-  "source_root": "/Users/enterxx/Desktop/university/4course/smz/validation/technical/input/kitti/training",
+  "source_root": "[каталог проверки]/staging/fresh/validation/technical/input/kitti/training",
   "frame_ids": [
     "000000",
     "000001",

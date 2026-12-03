@@ -1,0 +1,9 @@
+{
+  "best": "./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/B0_seed0/weights/best.pt",
+  "weights_sha256": "1ff7bf8c9b907a15b3c795ce65cca3a571479f77e02168c38ec32ddde0331e14",
+  "method": "B0",
+  "seed": 0,
+  "protocol_hash": "edaf896cc95cb5213f9bdc7b96dcc0455c670e2bdb2e0d7417b803ca39ebddc9",
+  "dataset_sha256": "c30e37f74add41ac4ca1afec13196bf17e1a675e58486b737c6c50bf31bcda8d",
+  "status": "resource_pilot"
+}

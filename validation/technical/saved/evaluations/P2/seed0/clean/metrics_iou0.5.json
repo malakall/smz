@@ -3,12 +3,12 @@
   "seed": 0,
   "speed_kmh": 0,
   "exposure_ms": 0,
-  "protocol_hash": "7a4ddc7ec2c9841d1e1c57be5413b06665a8796472b4a5785dcacd74eac49a61",
+  "protocol_hash": "6b009142695195a304d30d2e6eca90b3d4657a3f3c3284ded7e7afd98e86078f",
   "test_manifest_hash": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1",
   "status": "synthetic_smoke",
-  "weights_sha256": "2745a5f3d7fe3a3945bf0b19c5ccbc0a24389bc03968803f382a8d36440b97f7",
+  "weights_sha256": "a84cb66b1e6e150a479f3a3c23f631a5e6eaa15664dae5b32b2d0ca391cbc278",
   "environment": {
-    "python": "3.12.14",
+    "python": "3.12.16",
     "platform": "macOS-26.2-arm64-arm-64bit",
     "packages": {
       "numpy": "1.26.4",

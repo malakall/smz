@@ -21,8 +21,8 @@ def load_config(path: str | Path = DEFAULT_CONFIG) -> dict:
         raise ValueError("Configuration must be a YAML mapping")
     if config["experiment"]["augmentation_probability"] != 0.5:
         raise ValueError("The approved protocol fixes augmentation probability at 0.5")
-    if config["experiment"]["status"] not in {"research", "synthetic_smoke"}:
-        raise ValueError("status must be research or synthetic_smoke")
+    if config["experiment"]["status"] not in {"research", "synthetic_smoke", "resource_pilot"}:
+        raise ValueError("Unknown experiment status")
     if config["experiment"]["status"] == "research":
         if not config["dataset"]["strict_counts"]:
             raise ValueError("Research runs require the full 3712/3769 split")

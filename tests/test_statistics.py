@@ -94,6 +94,14 @@ def test_synthetic_evaluations_require_explicit_opt_in(tmp_path):
     assert all(h["status"] == "synthetic_only" for h in result["hypotheses"].values())
 
 
+def test_resource_pilot_is_excluded_from_hypothesis_analysis(tmp_path):
+    inputs = tmp_path / "inputs"
+    inputs.mkdir()
+    (inputs / "pilot.json").write_text(json.dumps(evaluation(status="resource_pilot")), encoding="utf-8")
+    with pytest.raises(ValueError, match="pilot"):
+        analyze_experiment(inputs, tmp_path / "out", allow_synthetic=True)
+
+
 def test_complete_condition_grid_is_distinct_from_confirming_hypotheses(tmp_path):
     inputs = tmp_path / "inputs"
     inputs.mkdir()

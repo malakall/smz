@@ -63,7 +63,28 @@ def test_generated_cache_is_repeatable_and_shared_by_all_models(prepared_fixture
         assert set(cache["image_sha256"]) == set(manifest["ids"]["test"])
         assert cache["status"] == "synthetic_smoke"
     key = manifest["ids"]["test"][0]
-    assert (generated[0] / f"{key}.png").resolve() == (Path(manifest["source_root"]) / "image_2" / f"{key}.png").resolve()
+    cached = generated[0] / f"{key}.png"
+    original = Path(manifest["source_root"]) / "image_2" / cached.name
+    assert cached.read_bytes() == original.read_bytes()
+
+
+def test_clean_images_are_copied_when_symlinks_are_forbidden(request, monkeypatch):
+    def forbid_symlink(*args, **kwargs):
+        raise PermissionError("symlink permission denied")
+
+    monkeypatch.setattr(Path, "symlink_to", forbid_symlink)
+    cfg, manifest = request.getfixturevalue("prepared_fixture")
+    images = Path(cfg["dataset"]["prepared"]) / "images"
+    prepared_images = list(images.rglob("*.png"))
+    assert len(prepared_images) == sum(len(ids) for ids in manifest["ids"].values())
+    assert all(not file.is_symlink() for file in prepared_images)
+    [directory] = generate_conditions(cfg, ["clean"])
+    for frame in manifest["ids"]["test"]:
+        copied = directory / f"{frame}.png"
+        original = Path(manifest["source_root"]) / "image_2" / copied.name
+        assert not copied.is_symlink()
+        assert copied.read_bytes() == original.read_bytes()
+    assert generate_conditions(cfg, ["clean"]) == [directory]
 
 
 def test_corrupted_cached_image_is_rejected(prepared_fixture):

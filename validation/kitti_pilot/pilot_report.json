@@ -1,0 +1,271 @@
+{
+  "status": "passed_gpu",
+  "scientific_result": false,
+  "research_protocol_hash": "133f3e35a0868a3d123db0822693df8e2e5a6e47770654aa512dfc0f62ccc2d1",
+  "pilot_protocol_hash": "edaf896cc95cb5213f9bdc7b96dcc0455c670e2bdb2e0d7417b803ca39ebddc9",
+  "device": "mps",
+  "hardware": "Apple M4",
+  "system_ram_bytes": 17179869184,
+  "gpu_total_bytes": null,
+  "mps_recommended_max_bytes": 12713115648,
+  "mps_cpu_fallback": true,
+  "torch_cuda_version": null,
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "1.26.4",
+      "opencv-python": "4.10.0.84",
+      "scipy": "1.14.1",
+      "ultralytics": "8.3.0",
+      "torch": "2.5.1",
+      "torchvision": "0.20.1",
+      "pretrainedmodels": "0.7.4",
+      "pillow": "11.0.0"
+    }
+  },
+  "imgsz": 640,
+  "batch": 16,
+  "amp": false,
+  "epochs": 1,
+  "seed": 0,
+  "conditions": [
+    "clean",
+    "v90_t20"
+  ],
+  "training": [
+    {
+      "method": "B0",
+      "batches": [
+        {
+          "batch_size": 16,
+          "loss": 92.38865661621094
+        },
+        {
+          "batch_size": 16,
+          "loss": 99.73719787597656
+        },
+        {
+          "batch_size": 16,
+          "loss": 97.48576354980469
+        }
+      ],
+      "checkpoint_sha256": "1ff7bf8c9b907a15b3c795ce65cca3a571479f77e02168c38ec32ddde0331e14",
+      "seconds": 47.37372737505939,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 4,
+        "max_sampled_tensor_bytes": 315632640,
+        "max_sampled_driver_bytes": 7888338944
+      }
+    },
+    {
+      "method": "P1",
+      "batches": [
+        {
+          "batch_size": 16,
+          "loss": 95.88665771484375
+        },
+        {
+          "batch_size": 16,
+          "loss": 106.41363525390625
+        },
+        {
+          "batch_size": 16,
+          "loss": 101.92138671875
+        }
+      ],
+      "checkpoint_sha256": "13f14f66951010f92c2fc55717dc002eed984d150821c89b69c9fde4d9d2669b",
+      "seconds": 14.501890084007755,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 4,
+        "max_sampled_tensor_bytes": 315632640,
+        "max_sampled_driver_bytes": 8011104256
+      }
+    },
+    {
+      "method": "P2",
+      "batches": [
+        {
+          "batch_size": 16,
+          "loss": 94.9462890625
+        },
+        {
+          "batch_size": 16,
+          "loss": 102.18360900878906
+        },
+        {
+          "batch_size": 16,
+          "loss": 101.10737609863281
+        }
+      ],
+      "checkpoint_sha256": "a795104e5b75c4ee6573ed02ee6229eb04f5abe299efd11a092ddacc31f0a7bc",
+      "seconds": 11.370839582988992,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 4,
+        "max_sampled_tensor_bytes": 315632640,
+        "max_sampled_driver_bytes": 8046788608
+      }
+    }
+  ],
+  "evaluation": [
+    {
+      "method": "B0",
+      "metric_files": [
+        "run/evaluations/B0/seed0/clean/metrics_iou0.5.json",
+        "run/evaluations/B0/seed0/clean/metrics_iou0.7.json",
+        "run/evaluations/B0/seed0/v90_t20/metrics_iou0.5.json",
+        "run/evaluations/B0/seed0/v90_t20/metrics_iou0.7.json"
+      ],
+      "detector_sha256": "1ff7bf8c9b907a15b3c795ce65cca3a571479f77e02168c38ec32ddde0331e14",
+      "seconds": 1.876765334047377,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 13,
+        "max_sampled_tensor_bytes": 46494464,
+        "max_sampled_driver_bytes": 465879040
+      }
+    },
+    {
+      "method": "P1",
+      "metric_files": [
+        "run/evaluations/P1/seed0/clean/metrics_iou0.5.json",
+        "run/evaluations/P1/seed0/clean/metrics_iou0.7.json",
+        "run/evaluations/P1/seed0/v90_t20/metrics_iou0.5.json",
+        "run/evaluations/P1/seed0/v90_t20/metrics_iou0.7.json"
+      ],
+      "detector_sha256": "13f14f66951010f92c2fc55717dc002eed984d150821c89b69c9fde4d9d2669b",
+      "seconds": 0.9675662919180468,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 13,
+        "max_sampled_tensor_bytes": 46494464,
+        "max_sampled_driver_bytes": 465879040
+      }
+    },
+    {
+      "method": "P2",
+      "metric_files": [
+        "run/evaluations/P2/seed0/clean/metrics_iou0.5.json",
+        "run/evaluations/P2/seed0/clean/metrics_iou0.7.json",
+        "run/evaluations/P2/seed0/v90_t20/metrics_iou0.5.json",
+        "run/evaluations/P2/seed0/v90_t20/metrics_iou0.7.json"
+      ],
+      "detector_sha256": "a795104e5b75c4ee6573ed02ee6229eb04f5abe299efd11a092ddacc31f0a7bc",
+      "seconds": 0.9486567500280216,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 13,
+        "max_sampled_tensor_bytes": 46494464,
+        "max_sampled_driver_bytes": 277135360
+      }
+    },
+    {
+      "method": "P3",
+      "metric_files": [
+        "run/evaluations/P3/seed0/clean/metrics_iou0.5.json",
+        "run/evaluations/P3/seed0/clean/metrics_iou0.7.json",
+        "run/evaluations/P3/seed0/v90_t20/metrics_iou0.5.json",
+        "run/evaluations/P3/seed0/v90_t20/metrics_iou0.7.json"
+      ],
+      "detector_sha256": "1ff7bf8c9b907a15b3c795ce65cca3a571479f77e02168c38ec32ddde0331e14",
+      "seconds": 8.125482958974317,
+      "memory": {
+        "kind": "mps_sampled",
+        "samples": 13,
+        "max_sampled_tensor_bytes": 364369664,
+        "max_sampled_driver_bytes": 1525694464
+      }
+    }
+  ],
+  "weights": {
+    "yolov8s_sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+    "fpn_inception_sha256": "0ab85a0419534bca6c8bee65eff3c163313e647b4577d493d679aa31169b0eea",
+    "fpn_source_sha256": "baf7f973519c30644e6ba0f95ef73376963991c34bfc533e32dcc94fe15e51a0"
+  },
+  "frames": {
+    "train": [
+      "000012",
+      "000013",
+      "000017",
+      "000022",
+      "000032",
+      "000036",
+      "000044",
+      "000045",
+      "000055",
+      "000060",
+      "000064",
+      "000072",
+      "000080",
+      "000113",
+      "000127",
+      "000138",
+      "000141",
+      "000148",
+      "000154",
+      "000157",
+      "000210",
+      "000217",
+      "000227",
+      "000253",
+      "000256",
+      "000326",
+      "000339",
+      "000434",
+      "000435",
+      "000464",
+      "000466",
+      "000575",
+      "000593",
+      "000617",
+      "000649",
+      "000685",
+      "000707",
+      "000711",
+      "000786",
+      "001098",
+      "001313",
+      "001581",
+      "001761",
+      "002024",
+      "002116",
+      "002443",
+      "003015",
+      "006347"
+    ],
+    "val": [
+      "000016",
+      "000087",
+      "000119",
+      "000232",
+      "000424",
+      "000690"
+    ],
+    "test": [
+      "000026",
+      "000029",
+      "000038",
+      "000046",
+      "000622",
+      "000673"
+    ]
+  },
+  "dataset_sha256": "c30e37f74add41ac4ca1afec13196bf17e1a675e58486b737c6c50bf31bcda8d",
+  "disk": {
+    "free_before_prepare_bytes": 48946241536,
+    "free_after_cache_bytes": 48936456192,
+    "conditions": {
+      "clean": {
+        "image_bytes": 5003363,
+        "copied_or_generated_bytes": 0
+      },
+      "v90_t20": {
+        "image_bytes": 4415024,
+        "copied_or_generated_bytes": 4415024
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+name: Проверка чистого клона на Windows
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.gitattributes'
+      - '.github/workflows/windows-check.yml'
+      - 'pyproject.toml'
+      - 'requirements.txt'
+      - 'splits/**'
+      - 'src/**'
+      - 'tests/**'
+      - 'scripts/**'
+
+permissions:
+  contents: read
+
+jobs:
+  checkout-and-prepare:
+    runs-on: windows-latest
+    steps:
+      - name: Настроить Git до получения файлов
+        run: git config --global core.autocrlf true
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Установить зависимости
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip install --no-deps -e .
+      - name: Сверить хеш карты и разбиение KITTI
+        run: python scripts/audit_splits.py
+      - name: Проверить AP50 и подготовку данных при запрете ссылок
+        run: python -m pytest -q tests/test_metrics.py tests/test_pipeline.py tests/test_statistics.py
+      - name: Запустить подготовку, обучение и оценку из чистого клона
+        run: python -m motion_blur smoke --train --input validation/technical/input --output artifacts/windows_smoke

@@ -8,6 +8,7 @@ import json
 import platform
 import shutil
 from pathlib import Path
+from typing import Any, Callable
 
 import numpy as np
 
@@ -166,7 +167,7 @@ def validate_condition(
 
 def generate_conditions(config: dict, names: list[str] | None = None) -> list[Path]:
     from .blur import local_motion_blur
-    from .data import frame_seed, image_path, load_image, read_focal, read_labels, save_image
+    from .data import attach_image, frame_seed, image_path, load_image, read_focal, read_labels, save_image
 
     manifest = prepared_manifest(config)
     _, output = paths(config)
@@ -188,7 +189,7 @@ def generate_conditions(config: dict, names: list[str] | None = None) -> list[Pa
             continue
         directory.mkdir(parents=True, exist_ok=True)
         ids = manifest["ids"]["test"]
-        source_size = sum(image_path(root, key).stat().st_size for key in ids)
+        source_size = sum(image_path(root, key).stat().st_size for key in ids) if speed else 0
         if speed and shutil.disk_usage(directory).free < source_size * 1.5:
             raise OSError(f"Insufficient disk space to cache {name}; use a disk with more free space")
         hashes = {}
@@ -196,9 +197,7 @@ def generate_conditions(config: dict, names: list[str] | None = None) -> list[Pa
             source = image_path(root, key)
             destination = directory / f"{key}.png"
             if speed == 0:
-                if destination.exists() or destination.is_symlink():
-                    destination.unlink()
-                destination.symlink_to(source.resolve())
+                attach_image(source, destination)
             else:
                 image = load_image(source)
                 objects = read_labels(root / "label_2" / f"{key}.txt")
@@ -215,7 +214,10 @@ def generate_conditions(config: dict, names: list[str] | None = None) -> list[Pa
     return done
 
 
-def train(config: dict, methods: list[str], seeds: list[int]) -> list[Path]:
+def train(
+    config: dict, methods: list[str], seeds: list[int], *,
+    batch_callback: Callable[[Any], None] | None = None,
+) -> list[Path]:
     validate_selection(config, methods, seeds, training=True)
     from .runtime import experiment_device
     from .training import train_model
@@ -244,7 +246,7 @@ def train(config: dict, methods: list[str], seeds: list[int]) -> list[Path]:
                 raise ValueError(f"Missing or modified weights: {best}")
             best = train_model(
                 prepared, Path(config["dataset"]["root"]), directory, method, seed,
-                prepared / "length_pool.npy", train_options=options,
+                prepared / "length_pool.npy", train_options=options, batch_callback=batch_callback,
             )
             write_json(completed, {
                 "best": str(best.resolve()), "weights_sha256": file_hash(best),
@@ -309,7 +311,10 @@ def checkpoint(config: dict, method: str, seed: int) -> Path:
     return path
 
 
-def evaluate(config: dict, methods: list[str], seeds: list[int], names: list[str] | None = None) -> list[Path]:
+def evaluate(
+    config: dict, methods: list[str], seeds: list[int], names: list[str] | None = None, *,
+    frame_callback: Callable[[], None] | None = None,
+) -> list[Path]:
     validate_selection(config, methods, seeds)
     from .data import load_image, read_labels
     from .inference import Deblurrer, Detector
@@ -359,6 +364,8 @@ def evaluate(config: dict, methods: list[str], seeds: list[int], names: list[str
                         high["frame_id"] = key
                         high["ap_ranked"] = low["ranked"]
                         rows[iou].append(high)
+                    if frame_callback is not None:
+                        frame_callback()
                     if (index + 1) % 100 == 0:
                         print(f"{method}/{seed}/{name}: {index + 1}/{len(predictions)}", flush=True)
                 metadata = {

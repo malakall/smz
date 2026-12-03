@@ -1,0 +1,240 @@
+Creating new Ultralytics Settings v0.0.6 file ✅ 
+View Ultralytics Settings with 'yolo settings' or at './artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/ultralytics_settings/settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+engine/trainer: task=detect, mode=train, model=./yolov8s.pt, data=./artifacts/kitti_pilot_2026_12_01/prepared/data.yaml, epochs=1, time=None, patience=10, batch=16, imgsz=640, save=True, save_period=-1, cache=False, device=mps, workers=0, project=./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0, name=B0_seed0, exist_ok=False, pretrained=True, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/B0_seed0
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     29056  ultralytics.nn.modules.block.C2f             [64, 64, 1, True]             
+  3                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  4                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  5                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  6                  -1  2    788480  ultralytics.nn.modules.block.C2f             [256, 256, 2, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1838080  ultralytics.nn.modules.block.C2f             [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    591360  ultralytics.nn.modules.block.C2f             [768, 256, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 16                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 19                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1   1969152  ultralytics.nn.modules.block.C2f             [768, 512, 1]                 
+ 22        [15, 18, 21]  1    819795  ultralytics.nn.modules.head.Detect           [1, [128, 256, 512]]          
+Model summary: 249 layers, 9,839,347 parameters, 9,839,331 gradients, 23.6 GFLOPs
+
+Transferred 313/391 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+
+train: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train...:   0%|          | 0/48 [00:00<?, ?it/s]
+train: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train... 48 images, 0 backgrounds, 0 corrupt: 100%|██████████| 48/48 [00:00<00:00, 481.25it/s]
+train: New cache created: ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train.cache
+
+val: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val...:   0%|          | 0/6 [00:00<?, ?it/s]
+val: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val... 6 images, 0 backgrounds, 0 corrupt: 100%|██████████| 6/6 [00:00<00:00, 585.59it/s]
+val: New cache created: ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val.cache
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 0 dataloader workers
+Logging results to ./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/B0_seed0
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+        1/1      7.88G      1.405      3.308      1.061        182        640:   0%|          | 0/3 [00:21<?, ?it/s]
+        1/1      7.88G      1.405      3.308      1.061        182        640:  33%|███▎      | 1/3 [00:21<00:43, 21.61s/it]
+        1/1      7.89G      1.528      3.315      1.161        133        640:  33%|███▎      | 1/3 [00:24<00:43, 21.61s/it]
+        1/1      7.89G      1.528      3.315      1.161        133        640:  67%|██████▋   | 2/3 [00:24<00:10, 10.81s/it]
+        1/1      7.89G      1.555      3.274      1.205        143        640:  67%|██████▋   | 2/3 [00:27<00:10, 10.81s/it]
+        1/1      7.89G      1.555      3.274      1.205        143        640: 100%|██████████| 3/3 [00:27<00:00,  7.08s/it]
+        1/1      7.89G      1.555      3.274      1.205        143        640: 100%|██████████| 3/3 [00:27<00:00,  9.17s/it]
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:04<00:00,  4.34s/it]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:04<00:00,  4.34s/it]
+                   all          6         24     0.0111      0.833      0.187       0.12
+
+1 epochs completed in 0.009 hours.
+Optimizer stripped from ./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/B0_seed0/weights/last.pt, 19.9MB
+Optimizer stripped from ./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/B0_seed0/weights/best.pt, 19.9MB
+
+Validating ./artifacts/kitti_pilot_2026_12_01/run/training/B0/seed0/B0_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.16 torch-2.5.1 MPS (Apple M4)
+Model summary (fused): 186 layers, 9,828,051 parameters, 0 gradients, 23.3 GFLOPs
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  1.99it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  1.99it/s]
+                   all          6         24     0.0111      0.833      0.187       0.12
+Speed: 0.4ms preprocess, 65.2ms inference, 0.0ms loss, 4.8ms postprocess per image
+engine/trainer: task=detect, mode=train, model=./yolov8s.pt, data=./artifacts/kitti_pilot_2026_12_01/prepared/data.yaml, epochs=1, time=None, patience=10, batch=16, imgsz=640, save=True, save_period=-1, cache=False, device=mps, workers=0, project=./artifacts/kitti_pilot_2026_12_01/run/training/P1/seed0, name=P1_seed0, exist_ok=False, pretrained=True, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=./artifacts/kitti_pilot_2026_12_01/run/training/P1/seed0/P1_seed0
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     29056  ultralytics.nn.modules.block.C2f             [64, 64, 1, True]             
+  3                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  4                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  5                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  6                  -1  2    788480  ultralytics.nn.modules.block.C2f             [256, 256, 2, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1838080  ultralytics.nn.modules.block.C2f             [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    591360  ultralytics.nn.modules.block.C2f             [768, 256, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 16                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 19                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1   1969152  ultralytics.nn.modules.block.C2f             [768, 512, 1]                 
+ 22        [15, 18, 21]  1    819795  ultralytics.nn.modules.head.Detect           [1, [128, 256, 512]]          
+Model summary: 249 layers, 9,839,347 parameters, 9,839,331 gradients, 23.6 GFLOPs
+
+Transferred 313/391 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+
+train: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train.cache... 48 images, 0 backgrounds, 0 corrupt: 100%|██████████| 48/48 [00:00<?, ?it/s]
+train: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train.cache... 48 images, 0 backgrounds, 0 corrupt: 100%|██████████| 48/48 [00:00<?, ?it/s]
+
+val: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val.cache... 6 images, 0 backgrounds, 0 corrupt: 100%|██████████| 6/6 [00:00<?, ?it/s]
+val: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val.cache... 6 images, 0 backgrounds, 0 corrupt: 100%|██████████| 6/6 [00:00<?, ?it/s]
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 0 dataloader workers
+Logging results to ./artifacts/kitti_pilot_2026_12_01/run/training/P1/seed0/P1_seed0
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+        1/1      8.01G      1.535       3.34      1.118        182        640:   0%|          | 0/3 [00:02<?, ?it/s]
+        1/1      8.01G      1.535       3.34      1.118        182        640:  33%|███▎      | 1/3 [00:02<00:05,  2.82s/it]
+        1/1      7.94G      1.706      3.356       1.26        133        640:  33%|███▎      | 1/3 [00:05<00:05,  2.82s/it]
+        1/1      7.94G      1.706      3.356       1.26        133        640:  67%|██████▋   | 2/3 [00:05<00:02,  2.97s/it]
+        1/1      7.94G      1.724      3.317      1.297        143        640:  67%|██████▋   | 2/3 [00:10<00:02,  2.97s/it]
+        1/1      7.94G      1.724      3.317      1.297        143        640: 100%|██████████| 3/3 [00:10<00:00,  3.90s/it]
+        1/1      7.94G      1.724      3.317      1.297        143        640: 100%|██████████| 3/3 [00:10<00:00,  3.63s/it]
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  1.82it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  1.82it/s]
+                   all          6         24     0.0111      0.833      0.188       0.12
+
+1 epochs completed in 0.004 hours.
+Optimizer stripped from ./artifacts/kitti_pilot_2026_12_01/run/training/P1/seed0/P1_seed0/weights/last.pt, 19.9MB
+Optimizer stripped from ./artifacts/kitti_pilot_2026_12_01/run/training/P1/seed0/P1_seed0/weights/best.pt, 19.9MB
+
+Validating ./artifacts/kitti_pilot_2026_12_01/run/training/P1/seed0/P1_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.16 torch-2.5.1 MPS (Apple M4)
+Model summary (fused): 186 layers, 9,828,051 parameters, 0 gradients, 23.3 GFLOPs
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  4.56it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  4.55it/s]
+                   all          6         24     0.0111      0.833      0.187       0.12
+Speed: 0.3ms preprocess, 14.2ms inference, 0.0ms loss, 6.3ms postprocess per image
+engine/trainer: task=detect, mode=train, model=./yolov8s.pt, data=./artifacts/kitti_pilot_2026_12_01/prepared/data.yaml, epochs=1, time=None, patience=10, batch=16, imgsz=640, save=True, save_period=-1, cache=False, device=mps, workers=0, project=./artifacts/kitti_pilot_2026_12_01/run/training/P2/seed0, name=P2_seed0, exist_ok=False, pretrained=True, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=10, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=3.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=./artifacts/kitti_pilot_2026_12_01/run/training/P2/seed0/P2_seed0
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       928  ultralytics.nn.modules.conv.Conv             [3, 32, 3, 2]                 
+  1                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  2                  -1  1     29056  ultralytics.nn.modules.block.C2f             [64, 64, 1, True]             
+  3                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  4                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  5                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  6                  -1  2    788480  ultralytics.nn.modules.block.C2f             [256, 256, 2, True]           
+  7                  -1  1   1180672  ultralytics.nn.modules.conv.Conv             [256, 512, 3, 2]              
+  8                  -1  1   1838080  ultralytics.nn.modules.block.C2f             [512, 512, 1, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    591360  ultralytics.nn.modules.block.C2f             [768, 256, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 16                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 19                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1   1969152  ultralytics.nn.modules.block.C2f             [768, 512, 1]                 
+ 22        [15, 18, 21]  1    819795  ultralytics.nn.modules.head.Detect           [1, [128, 256, 512]]          
+Model summary: 249 layers, 9,839,347 parameters, 9,839,331 gradients, 23.6 GFLOPs
+
+Transferred 313/391 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+
+train: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train.cache... 48 images, 0 backgrounds, 0 corrupt: 100%|██████████| 48/48 [00:00<?, ?it/s]
+train: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/train.cache... 48 images, 0 backgrounds, 0 corrupt: 100%|██████████| 48/48 [00:00<?, ?it/s]
+
+val: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val.cache... 6 images, 0 backgrounds, 0 corrupt: 100%|██████████| 6/6 [00:00<?, ?it/s]
+val: Scanning ./artifacts/kitti_pilot_2026_12_01/prepared/labels/val.cache... 6 images, 0 backgrounds, 0 corrupt: 100%|██████████| 6/6 [00:00<?, ?it/s]
+optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 0 dataloader workers
+Logging results to ./artifacts/kitti_pilot_2026_12_01/run/training/P2/seed0/P2_seed0
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+  0%|          | 0/3 [00:00<?, ?it/s]
+        1/1      8.05G       1.48      3.314       1.14        182        640:   0%|          | 0/3 [00:02<?, ?it/s]
+        1/1      8.05G       1.48      3.314       1.14        182        640:  33%|███▎      | 1/3 [00:02<00:05,  2.97s/it]
+        1/1      7.97G      1.613      3.327       1.22        133        640:  33%|███▎      | 1/3 [00:05<00:05,  2.97s/it]
+        1/1      7.97G      1.613      3.327       1.22        133        640:  67%|██████▋   | 2/3 [00:05<00:02,  2.87s/it]
+        1/1      7.98G      1.642      3.297      1.275        143        640:  67%|██████▋   | 2/3 [00:08<00:02,  2.87s/it]
+        1/1      7.98G      1.642      3.297      1.275        143        640: 100%|██████████| 3/3 [00:08<00:00,  3.02s/it]
+        1/1      7.98G      1.642      3.297      1.275        143        640: 100%|██████████| 3/3 [00:08<00:00,  2.99s/it]
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  2.23it/s]
+                   all          6         24     0.0111      0.833      0.187      0.117
+
+1 epochs completed in 0.003 hours.
+Optimizer stripped from ./artifacts/kitti_pilot_2026_12_01/run/training/P2/seed0/P2_seed0/weights/last.pt, 19.9MB
+Optimizer stripped from ./artifacts/kitti_pilot_2026_12_01/run/training/P2/seed0/P2_seed0/weights/best.pt, 19.9MB
+
+Validating ./artifacts/kitti_pilot_2026_12_01/run/training/P2/seed0/P2_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.16 torch-2.5.1 MPS (Apple M4)
+Model summary (fused): 186 layers, 9,828,051 parameters, 0 gradients, 23.3 GFLOPs
+
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  5.52it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  5.52it/s]
+                   all          6         24     0.0111      0.833      0.188      0.117
+Speed: 0.3ms preprocess, 13.4ms inference, 0.0ms loss, 3.9ms postprocess per image
+./external/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+./external/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+./external/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+./external/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+./external/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+./external/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+./external/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+./external/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+./external/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+./artifacts/kitti_pilot_2026_12_01/pilot_report.json

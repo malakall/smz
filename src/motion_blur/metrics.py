@@ -105,23 +105,26 @@ class RankedAP:
         )
         self.frames = np.asarray([index for index, _ in ranked], dtype=np.int64)
         self.tp = np.asarray([entry["tp"] for _, entry in ranked], dtype=np.int64)
+        scores = np.asarray([entry["score"] for _, entry in ranked], dtype=np.float64)
+        self.score_starts = np.flatnonzero(np.r_[True, scores[1:] != scores[:-1]]) if len(scores) else np.array([], dtype=int)
 
     def compute(self, multiplicity: np.ndarray) -> float | None:
         n = int(self.objects @ multiplicity)
-        if not n:
-            return None
+        if not n or not len(self.frames):
+            return None if not n else 0.0
         weights = multiplicity[self.frames]
-        present = weights > 0
-        return _interpolated_ap(weights[present], self.tp[present], n)
+        totals = np.add.reduceat(weights, self.score_starts)
+        hits = np.add.reduceat(weights * self.tp, self.score_starts)
+        present = totals > 0
+        return _interpolated_ap(totals[present], hits[present], n)
 
 
-def _interpolated_ap(weights: np.ndarray, true_positives: np.ndarray, n: int) -> float:
-    if not len(weights):
+def _interpolated_ap(totals: np.ndarray, hits: np.ndarray, n: int) -> float:
+    if not len(totals):
         return 0.0
-    # Кратность кадра задаёт веса TP и FP в общем ранжировании.
-    tp = np.cumsum(weights * true_positives, dtype=np.float64)
+    tp = np.cumsum(hits, dtype=np.float64)
     recall = tp / n
-    precision = tp / np.cumsum(weights, dtype=np.float64)
+    precision = tp / np.cumsum(totals, dtype=np.float64)
     precision = np.maximum.accumulate(precision[::-1])[::-1]
     samples = np.linspace(0.0, 1.0, 101)
     positions = np.searchsorted(recall, samples, side="left")

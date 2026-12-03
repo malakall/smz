@@ -1,7 +1,7 @@
 {
   "format_version": 1,
-  "source_root": "/Users/enterxx/Desktop/university/4course/smz/validation/technical/input/kitti/training",
-  "prepared_root": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared",
+  "source_root": "[каталог проверки]/staging/fresh/validation/technical/input/kitti/training",
+  "prepared_root": "[каталог проверки]/smoke_out/prepared",
   "seed": 0,
   "val_fraction": 0.1,
   "protocol_counts_verified": false,
@@ -42,11 +42,11 @@
     ]
   },
   "splits": {
-    "train": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/splits/train.txt",
-    "val": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/splits/val.txt",
-    "test": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/splits/test.txt"
+    "train": "[каталог проверки]/smoke_out/prepared/splits/train.txt",
+    "val": "[каталог проверки]/smoke_out/prepared/splits/val.txt",
+    "test": "[каталог проверки]/smoke_out/prepared/splits/test.txt"
   },
-  "data_yaml": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml",
+  "data_yaml": "[каталог проверки]/smoke_out/prepared/data.yaml",
   "source_split_sha256": {
     "train": "4069e97d7abbbc996bb89599bb4731f42151a47d0dc9fa912be7d08eae9f7ef1",
     "test": "61b466c94074f34c2453a4bb6553ee53c20465401e95c9a7753608cf7aa4ea79"
@@ -57,332 +57,332 @@
   "source_files": {
     "image_2/000000.png": {
       "size": 20851,
-      "mtime_ns": 1795805050038310104,
+      "mtime_ns": 1796157646812179999,
       "sha256": "9ac6356945e9625755c2240e377daa19032595820b710b5d1e6855d98d885f06"
     },
     "label_2/000000.txt": {
       "size": 42,
-      "mtime_ns": 1795805050038485396,
+      "mtime_ns": 1796157646814267908,
       "sha256": "10ecd1fd331a6d7d4405459427584141925d4647886b69740a55970fd2a2d4bc"
     },
     "calib/000000.txt": {
       "size": 34,
-      "mtime_ns": 1795805050038588188,
+      "mtime_ns": 1796157646810930254,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000001.png": {
       "size": 20870,
-      "mtime_ns": 1795805050042597903,
+      "mtime_ns": 1796157646812370082,
       "sha256": "ddc983dcaf9c80ace41552b220153cb2ebfea4738f75a2ca8fd387e8c2b6141a"
     },
     "label_2/000001.txt": {
       "size": 43,
-      "mtime_ns": 1795805050042725278,
+      "mtime_ns": 1796157646814320366,
       "sha256": "d37f794823ec25a23e17ee853f9e14d251bf9d7f8a63e3a1e8cf37bc69e99b70"
     },
     "calib/000001.txt": {
       "size": 34,
-      "mtime_ns": 1795805050042817486,
+      "mtime_ns": 1796157646810985879,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000002.png": {
       "size": 20861,
-      "mtime_ns": 1795805050046909952,
+      "mtime_ns": 1796157646812464040,
       "sha256": "5d268b0ac48d5d2675ab0cba7a4bb5c4a1db55dc5c3d1c85e64cfb8f4eff2585"
     },
     "label_2/000002.txt": {
       "size": 43,
-      "mtime_ns": 1795805050047073494,
+      "mtime_ns": 1796157646814369199,
       "sha256": "a5c519fb656e36e7c01c39325b08642b6c31b9f939f63cc7b8d500e32bf482c7"
     },
     "calib/000002.txt": {
       "size": 34,
-      "mtime_ns": 1795805050047184327,
+      "mtime_ns": 1796157646811037254,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000003.png": {
       "size": 20856,
-      "mtime_ns": 1795805050051168584,
+      "mtime_ns": 1796157646812554206,
       "sha256": "65c0a7d81c50acdb66f092db0f55cc7b439674b0f2c0a9565aca650f536166c2"
     },
     "label_2/000003.txt": {
       "size": 42,
-      "mtime_ns": 1795805050051296459,
+      "mtime_ns": 1796157646814418282,
       "sha256": "f5d4b2674199fe172594369088705668b9ac0f75837bfe1604003900929bf32f"
     },
     "calib/000003.txt": {
       "size": 34,
-      "mtime_ns": 1795805050051397834,
+      "mtime_ns": 1796157646811087337,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000004.png": {
       "size": 20847,
-      "mtime_ns": 1795805050057792387,
+      "mtime_ns": 1796157646812643789,
       "sha256": "72365c029bc42800ff0533fa8e93465dd3111962bb5b0f822aae8edbc05cc659"
     },
     "label_2/000004.txt": {
       "size": 44,
-      "mtime_ns": 1795805050058122804,
+      "mtime_ns": 1796157646814469907,
       "sha256": "f0a1a690ed4b432b73ff45d4df0c264599c1ced4d8da7cbc21764e92a0e5bef6"
     },
     "calib/000004.txt": {
       "size": 34,
-      "mtime_ns": 1795805050058310721,
+      "mtime_ns": 1796157646811141128,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000005.png": {
       "size": 20848,
-      "mtime_ns": 1795805050063991148,
+      "mtime_ns": 1796157646812735747,
       "sha256": "9e022a1bf2a6646fb6d43568be6c00cacd6b4763a0efbd95d87fdf888fae6717"
     },
     "label_2/000005.txt": {
       "size": 45,
-      "mtime_ns": 1795805050066636069,
+      "mtime_ns": 1796157646814520198,
       "sha256": "11aa234d37714c10109cda3b7c028af1f307d62e845d654fd5b510b1a7533ab4"
     },
     "calib/000005.txt": {
       "size": 34,
-      "mtime_ns": 1795805050066734569,
+      "mtime_ns": 1796157646811194628,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000006.png": {
       "size": 20826,
-      "mtime_ns": 1795805050070708076,
+      "mtime_ns": 1796157646812824538,
       "sha256": "4e25ce99746e1e6b9df7abda27573b6eccc2807dfa88719318fb246951f599fe"
     },
     "label_2/000006.txt": {
       "size": 42,
-      "mtime_ns": 1795805050070819576,
+      "mtime_ns": 1796157646814569407,
       "sha256": "10ecd1fd331a6d7d4405459427584141925d4647886b69740a55970fd2a2d4bc"
     },
     "calib/000006.txt": {
       "size": 34,
-      "mtime_ns": 1795805050070901035,
+      "mtime_ns": 1796157646811246378,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000007.png": {
       "size": 20880,
-      "mtime_ns": 1795805050074834125,
+      "mtime_ns": 1796157646812915205,
       "sha256": "cc18870d7d7c1b4aa00b714fb49fa97fa54cbcd90ac8a0d1f5638e832879104d"
     },
     "label_2/000007.txt": {
       "size": 43,
-      "mtime_ns": 1795805050075003167,
+      "mtime_ns": 1796157646814621115,
       "sha256": "d37f794823ec25a23e17ee853f9e14d251bf9d7f8a63e3a1e8cf37bc69e99b70"
     },
     "calib/000007.txt": {
       "size": 34,
-      "mtime_ns": 1795805050075079000,
+      "mtime_ns": 1796157646811298502,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000008.png": {
       "size": 20886,
-      "mtime_ns": 1795805050079167632,
+      "mtime_ns": 1796157646813008788,
       "sha256": "31bf55cd3467f4108ab685cc31927b846cb256055db2e2340360b8b11a3de3b6"
     },
     "label_2/000008.txt": {
       "size": 43,
-      "mtime_ns": 1795805050079433633,
+      "mtime_ns": 1796157646814670614,
       "sha256": "a5c519fb656e36e7c01c39325b08642b6c31b9f939f63cc7b8d500e32bf482c7"
     },
     "calib/000008.txt": {
       "size": 34,
-      "mtime_ns": 1795805050079534508,
+      "mtime_ns": 1796157646811351169,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000009.png": {
       "size": 20811,
-      "mtime_ns": 1795805050083622931,
+      "mtime_ns": 1796157646813101204,
       "sha256": "ea4b369de8920bed10ff183fa4d84036d0e9866cbbc80baafdf579664131cc63"
     },
     "label_2/000009.txt": {
       "size": 42,
-      "mtime_ns": 1795805050083928224,
+      "mtime_ns": 1796157646814720739,
       "sha256": "f5d4b2674199fe172594369088705668b9ac0f75837bfe1604003900929bf32f"
     },
     "calib/000009.txt": {
       "size": 34,
-      "mtime_ns": 1795805050083985599,
+      "mtime_ns": 1796157646811402669,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000010.png": {
       "size": 20862,
-      "mtime_ns": 1795805050087886480,
+      "mtime_ns": 1796157646813190037,
       "sha256": "ebd4957cd05b2cbd11449fec9fcaa1a342bf9b32bf08946cec0512ae2f19122f"
     },
     "label_2/000010.txt": {
       "size": 44,
-      "mtime_ns": 1795805050088835940,
+      "mtime_ns": 1796157646814772281,
       "sha256": "f0a1a690ed4b432b73ff45d4df0c264599c1ced4d8da7cbc21764e92a0e5bef6"
     },
     "calib/000010.txt": {
       "size": 34,
-      "mtime_ns": 1795805050089085983,
+      "mtime_ns": 1796157646811456918,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000011.png": {
       "size": 20866,
-      "mtime_ns": 1795805050099299833,
+      "mtime_ns": 1796157646813278245,
       "sha256": "08599a37c3294ae57a1337b92671d6fa383492e96129d0f6bca967db0453cfe5"
     },
     "label_2/000011.txt": {
       "size": 45,
-      "mtime_ns": 1795805050099431209,
+      "mtime_ns": 1796157646814824364,
       "sha256": "11aa234d37714c10109cda3b7c028af1f307d62e845d654fd5b510b1a7533ab4"
     },
     "calib/000011.txt": {
       "size": 34,
-      "mtime_ns": 1795805050099525625,
+      "mtime_ns": 1796157646811510543,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000012.png": {
       "size": 20865,
-      "mtime_ns": 1795805050103455507,
+      "mtime_ns": 1796157646813368619,
       "sha256": "307ffeb6e76d434a26e4157ba7283f40d2fc7289294dc4936f49f7fbe7ef43a5"
     },
     "label_2/000012.txt": {
       "size": 42,
-      "mtime_ns": 1795805050104288967,
+      "mtime_ns": 1796157646814873280,
       "sha256": "10ecd1fd331a6d7d4405459427584141925d4647886b69740a55970fd2a2d4bc"
     },
     "calib/000012.txt": {
       "size": 34,
-      "mtime_ns": 1795805050104521051,
+      "mtime_ns": 1796157646811563751,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000013.png": {
       "size": 20892,
-      "mtime_ns": 1795805050114937735,
+      "mtime_ns": 1796157646813457953,
       "sha256": "17f37d2b7ea46fb4f4dda611696f225d1caeb3acc624a0f8be9a6125b4da2d15"
     },
     "label_2/000013.txt": {
       "size": 43,
-      "mtime_ns": 1795805050115219902,
+      "mtime_ns": 1796157646814924697,
       "sha256": "d37f794823ec25a23e17ee853f9e14d251bf9d7f8a63e3a1e8cf37bc69e99b70"
     },
     "calib/000013.txt": {
       "size": 34,
-      "mtime_ns": 1795805050115387361,
+      "mtime_ns": 1796157646811617418,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000014.png": {
       "size": 20850,
-      "mtime_ns": 1795805050119372743,
+      "mtime_ns": 1796157646813548160,
       "sha256": "18a63a081ecfe3d1ac853691d19184ab26744c214b6663790b6dc959fa16cec5"
     },
     "label_2/000014.txt": {
       "size": 43,
-      "mtime_ns": 1795805050120078536,
+      "mtime_ns": 1796157646814973947,
       "sha256": "a5c519fb656e36e7c01c39325b08642b6c31b9f939f63cc7b8d500e32bf482c7"
     },
     "calib/000014.txt": {
       "size": 34,
-      "mtime_ns": 1795805050120239786,
+      "mtime_ns": 1796157646811668168,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000015.png": {
       "size": 20851,
-      "mtime_ns": 1795805050128582800,
+      "mtime_ns": 1796157646813638660,
       "sha256": "6d2d3f3fb6c52592412df9598bca4bfdc4de907f2219ce91a0626bb284213581"
     },
     "label_2/000015.txt": {
       "size": 42,
-      "mtime_ns": 1795805050128737884,
+      "mtime_ns": 1796157646815023321,
       "sha256": "f5d4b2674199fe172594369088705668b9ac0f75837bfe1604003900929bf32f"
     },
     "calib/000015.txt": {
       "size": 34,
-      "mtime_ns": 1795805050128806092,
+      "mtime_ns": 1796157646811720126,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000016.png": {
       "size": 20835,
-      "mtime_ns": 1795805050137471857,
+      "mtime_ns": 1796157646813726410,
       "sha256": "50ee61fe0b69197141b26e54ba4fafbfbca578378ba1f5ed0c69710ca393938e"
     },
     "label_2/000016.txt": {
       "size": 44,
-      "mtime_ns": 1795805050140194945,
+      "mtime_ns": 1796157646815074696,
       "sha256": "f0a1a690ed4b432b73ff45d4df0c264599c1ced4d8da7cbc21764e92a0e5bef6"
     },
     "calib/000016.txt": {
       "size": 34,
-      "mtime_ns": 1795805050140427946,
+      "mtime_ns": 1796157646811775792,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000017.png": {
       "size": 20818,
-      "mtime_ns": 1795805050146210205,
+      "mtime_ns": 1796157646813816368,
       "sha256": "278c9001329346d5f11116396e34b8b1519d4ecb3ef9e5a510c22ced9a173ae8"
     },
     "label_2/000017.txt": {
       "size": 45,
-      "mtime_ns": 1795805050146395581,
+      "mtime_ns": 1796157646815127363,
       "sha256": "11aa234d37714c10109cda3b7c028af1f307d62e845d654fd5b510b1a7533ab4"
     },
     "calib/000017.txt": {
       "size": 34,
-      "mtime_ns": 1795805050146477914,
+      "mtime_ns": 1796157646811828542,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000018.png": {
       "size": 20856,
-      "mtime_ns": 1795805050150452921,
+      "mtime_ns": 1796157646813904951,
       "sha256": "38f5f2da49ace6793c6724c416a5a6b8273bcdb140dd4edfb84c7f8333c0e539"
     },
     "label_2/000018.txt": {
       "size": 42,
-      "mtime_ns": 1795805050150576130,
+      "mtime_ns": 1796157646815178779,
       "sha256": "10ecd1fd331a6d7d4405459427584141925d4647886b69740a55970fd2a2d4bc"
     },
     "calib/000018.txt": {
       "size": 34,
-      "mtime_ns": 1795805050150668338,
+      "mtime_ns": 1796157646811884833,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000019.png": {
       "size": 20846,
-      "mtime_ns": 1795805050159779896,
+      "mtime_ns": 1796157646813992742,
       "sha256": "52797d0aefc20454f79392c602b3169a44502d2b1f8f11b5486372c4bf622a72"
     },
     "label_2/000019.txt": {
       "size": 43,
-      "mtime_ns": 1795805050160048229,
+      "mtime_ns": 1796157646815230279,
       "sha256": "d37f794823ec25a23e17ee853f9e14d251bf9d7f8a63e3a1e8cf37bc69e99b70"
     },
     "calib/000019.txt": {
       "size": 34,
-      "mtime_ns": 1795805050160483938,
+      "mtime_ns": 1796157646811939583,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000020.png": {
       "size": 20835,
-      "mtime_ns": 1795805050166350490,
+      "mtime_ns": 1796157646814087992,
       "sha256": "7b05bb19d3ca6fff2e66d574c069d0a979b862a24903dcd578d47272f26c305b"
     },
     "label_2/000020.txt": {
       "size": 43,
-      "mtime_ns": 1795805050166620616,
+      "mtime_ns": 1796157646815285029,
       "sha256": "a5c519fb656e36e7c01c39325b08642b6c31b9f939f63cc7b8d500e32bf482c7"
     },
     "calib/000020.txt": {
       "size": 34,
-      "mtime_ns": 1795805050172376459,
+      "mtime_ns": 1796157646811993916,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     },
     "image_2/000021.png": {
       "size": 20892,
-      "mtime_ns": 1795805050179388846,
+      "mtime_ns": 1796157646814177408,
       "sha256": "7ef31c3dfd033b640de452b06b6ca0215e401a6ab3bcec2c4a39e405de32fc8d"
     },
     "label_2/000021.txt": {
       "size": 42,
-      "mtime_ns": 1795805050179588138,
+      "mtime_ns": 1796157646815335529,
       "sha256": "f5d4b2674199fe172594369088705668b9ac0f75837bfe1604003900929bf32f"
     },
     "calib/000021.txt": {
       "size": 34,
-      "mtime_ns": 1795805050179676138,
+      "mtime_ns": 1796157646812046625,
       "sha256": "86740d9b712643e4a30aa1feed547f760ca2fb0521db59f1dff2e3251989882a"
     }
   },
@@ -390,7 +390,7 @@
   "training_labels": "All valid Car/Van/Truck boxes, including evaluation-ignored vehicles.",
   "evaluation_filter": "Car/Van/Truck; occlusion 0 or 1; truncation <= 0.3; bbox height >= 25 pixels.",
   "prepared_files": {
-    "data.yaml": "78826118be064e92d5f4ff4a53a48726ca853f8c103446f895394439d67f6f0a",
+    "data.yaml": "6031730f7229eccc9269bcc561419ceae996494b1cc1741d6d036055e5d36f24",
     "labels/test/000016.txt": "3e2c86dcc04aa5ad4a16e378a594ed19b32adf2e56096e63ebeae09dcfd96daa",
     "labels/test/000017.txt": "692f8236d2538f56787ab1d72bdbb05d9b295aa2b2e350b3a8f0684a35cb7926",
     "labels/test/000018.txt": "8b3d1816c67f6aaa9ac41b302a31effa675af49447924334e0277b5221077977",
@@ -510,6 +510,6 @@
   "dataset_sha256": "01e10afcd3eafbc1a89e0fbe5db654c12c625b0debd54fe4f60c3266acdd03e1",
   "length_pool_sha256": {
     "npy": "3039c0f8135787b7b70a7c4b4e1220c7a31b8e958309c5bec06cc1df97ce66e3",
-    "json": "1178d8fc281b2f700be89d2202eeaa335532c2abe0c85e09b1c3169672e35d27"
+    "json": "94c7d17abcd379097c19a321a2d55c303010ecc49812bc9c242607e20cfff678"
   }
 }

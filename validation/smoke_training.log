@@ -1,7 +1,7 @@
 Creating new Ultralytics Settings v0.0.6 file ✅ 
-View Ultralytics Settings with 'yolo settings' or at '/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/ultralytics_settings/settings.json'
+View Ultralytics Settings with 'yolo settings' or at '[каталог проверки]/smoke_out/run/training/B0/seed0/ultralytics_settings/settings.json'
 Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
-engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0, name=B0_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0
+engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=[каталог проверки]/smoke_out/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=[каталог проверки]/smoke_out/run/training/B0/seed0, name=B0_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=[каталог проверки]/smoke_out/run/training/B0/seed0/B0_seed0
 Overriding model.yaml nc=80 with nc=1
 
                    from  n    params  module                                       arguments                     
@@ -32,17 +32,17 @@ YOLOv8n summary: 249 layers, 2,690,403 parameters, 2,690,387 gradients, 6.9 GFLO
 
 Freezing layer 'model.22.dfl.conv.weight'
 
-train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train...:   0%|          | 0/14 [00:00<?, ?it/s]
-train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<00:00, 2761.36it/s]
-train: New cache created: /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache
+train: Scanning [каталог проверки]/smoke_out/prepared/labels/train...:   0%|          | 0/14 [00:00<?, ?it/s]
+train: Scanning [каталог проверки]/smoke_out/prepared/labels/train... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<00:00, 3035.58it/s]
+train: New cache created: [каталог проверки]/smoke_out/prepared/labels/train.cache
 
-val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val...:   0%|          | 0/2 [00:00<?, ?it/s]
-val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<00:00, 3540.99it/s]
-val: New cache created: /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache
+val: Scanning [каталог проверки]/smoke_out/prepared/labels/val...:   0%|          | 0/2 [00:00<?, ?it/s]
+val: Scanning [каталог проверки]/smoke_out/prepared/labels/val... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<00:00, 4385.05it/s]
+val: New cache created: [каталог проверки]/smoke_out/prepared/labels/val.cache
 optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
 Image sizes 128 train, 128 val
 Using 0 dataloader workers
-Logging results to /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0
+Logging results to [каталог проверки]/smoke_out/run/training/B0/seed0/B0_seed0
 Starting training for 1 epochs...
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
@@ -51,32 +51,31 @@ Starting training for 1 epochs...
         1/1         0G       3.44      2.475      2.112          3        128:   0%|          | 0/7 [00:00<?, ?it/s]
         1/1         0G      1.932      1.646      1.228          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
         1/1         0G      3.438      2.562      2.376          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
-        1/1         0G      3.438      2.562      2.376          2        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
-        1/1         0G       2.59      2.067      1.789          6        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
-        1/1         0G      2.442      1.963      1.696          3        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
-        1/1         0G      2.041      1.733      1.417          2        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
-        1/1         0G       1.75      1.566      1.215          5        128:  43%|████▎     | 3/7 [00:00<00:00, 23.42it/s]
-        1/1         0G       1.75      1.566      1.215          5        128: 100%|██████████| 7/7 [00:00<00:00, 29.45it/s]
-        1/1         0G       1.75      1.566      1.215          5        128: 100%|██████████| 7/7 [00:00<00:00, 28.49it/s]
+        1/1         0G      3.438      2.562      2.376          2        128:  43%|████▎     | 3/7 [00:00<00:00, 26.78it/s]
+        1/1         0G       2.59      2.067      1.789          6        128:  43%|████▎     | 3/7 [00:00<00:00, 26.78it/s]
+        1/1         0G      2.442      1.963      1.696          3        128:  43%|████▎     | 3/7 [00:00<00:00, 26.78it/s]
+        1/1         0G      2.041      1.733      1.417          2        128:  43%|████▎     | 3/7 [00:00<00:00, 26.78it/s]
+        1/1         0G       1.75      1.566      1.215          5        128:  43%|████▎     | 3/7 [00:00<00:00, 26.78it/s]
+        1/1         0G       1.75      1.566      1.215          5        128: 100%|██████████| 7/7 [00:00<00:00, 30.47it/s]
+        1/1         0G       1.75      1.566      1.215          5        128: 100%|██████████| 7/7 [00:00<00:00, 29.92it/s]
 
                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  8.17it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00,  8.15it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 11.13it/s]
                    all          2          2          0          0          0          0
 
 1 epochs completed in 0.000 hours.
-Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0/weights/last.pt, 5.6MB
-Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0/weights/best.pt, 5.6MB
+Optimizer stripped from [каталог проверки]/smoke_out/run/training/B0/seed0/B0_seed0/weights/last.pt, 5.6MB
+Optimizer stripped from [каталог проверки]/smoke_out/run/training/B0/seed0/B0_seed0/weights/best.pt, 5.6MB
 
-Validating /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/B0/seed0/B0_seed0/weights/best.pt...
-Ultralytics 8.3.0 🚀 Python-3.12.14 torch-2.5.1 CPU (arm64)
+Validating [каталог проверки]/smoke_out/run/training/B0/seed0/B0_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.16 torch-2.5.1 CPU (arm64)
 YOLOv8n summary (fused): 186 layers, 2,684,563 parameters, 0 gradients, 6.8 GFLOPs
 
                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 75.90it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 121.64it/s]
                    all          2          2          0          0          0          0
-Speed: 0.0ms preprocess, 5.3ms inference, 0.0ms loss, 0.2ms postprocess per image
-engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0, name=P1_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0
+Speed: 0.0ms preprocess, 3.2ms inference, 0.0ms loss, 0.1ms postprocess per image
+engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=[каталог проверки]/smoke_out/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=[каталог проверки]/smoke_out/run/training/P1/seed0, name=P1_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=[каталог проверки]/smoke_out/run/training/P1/seed0/P1_seed0
 Overriding model.yaml nc=80 with nc=1
 
                    from  n    params  module                                       arguments                     
@@ -107,15 +106,15 @@ YOLOv8n summary: 249 layers, 2,690,403 parameters, 2,690,387 gradients, 6.9 GFLO
 
 Freezing layer 'model.22.dfl.conv.weight'
 
-train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
-train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+train: Scanning [каталог проверки]/smoke_out/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+train: Scanning [каталог проверки]/smoke_out/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
 
-val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
-val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+val: Scanning [каталог проверки]/smoke_out/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+val: Scanning [каталог проверки]/smoke_out/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
 optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
 Image sizes 128 train, 128 val
 Using 0 dataloader workers
-Logging results to /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0
+Logging results to [каталог проверки]/smoke_out/run/training/P1/seed0/P1_seed0
 Starting training for 1 epochs...
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
@@ -123,33 +122,32 @@ Starting training for 1 epochs...
   0%|          | 0/7 [00:00<?, ?it/s]
         1/1         0G       3.44      2.475      2.112          3        128:   0%|          | 0/7 [00:00<?, ?it/s]
         1/1         0G      1.905      1.631      1.205          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
-        1/1         0G      1.905      1.631      1.205          2        128:  29%|██▊       | 2/7 [00:00<00:00, 14.99it/s]
-        1/1         0G      2.807      2.203      1.984          2        128:  29%|██▊       | 2/7 [00:00<00:00, 14.99it/s]
-        1/1         0G      2.118      1.798      1.496          6        128:  29%|██▊       | 2/7 [00:00<00:00, 14.99it/s]
-        1/1         0G      2.118      1.798      1.496          6        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
-        1/1         0G      1.997       1.71      1.407          3        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
-        1/1         0G      1.667       1.52      1.175          2        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
-        1/1         0G      1.429      1.384      1.007          5        128:  57%|█████▋    | 4/7 [00:00<00:00, 15.78it/s]
-        1/1         0G      1.429      1.384      1.007          5        128: 100%|██████████| 7/7 [00:00<00:00, 17.83it/s]
-        1/1         0G      1.429      1.384      1.007          5        128: 100%|██████████| 7/7 [00:00<00:00, 17.22it/s]
+        1/1         0G      2.807      2.203      1.984          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
+        1/1         0G      2.807      2.203      1.984          2        128:  43%|████▎     | 3/7 [00:00<00:00, 21.01it/s]
+        1/1         0G      2.118      1.798      1.496          6        128:  43%|████▎     | 3/7 [00:00<00:00, 21.01it/s]
+        1/1         0G      1.997       1.71      1.407          3        128:  43%|████▎     | 3/7 [00:00<00:00, 21.01it/s]
+        1/1         0G      1.667       1.52      1.175          2        128:  43%|████▎     | 3/7 [00:00<00:00, 21.01it/s]
+        1/1         0G      1.667       1.52      1.175          2        128:  86%|████████▌ | 6/7 [00:00<00:00, 18.92it/s]
+        1/1         0G      1.429      1.384      1.007          5        128:  86%|████████▌ | 6/7 [00:00<00:00, 18.92it/s]
+        1/1         0G      1.429      1.384      1.007          5        128: 100%|██████████| 7/7 [00:00<00:00, 19.72it/s]
 
                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 51.21it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 100.48it/s]
                    all          2          2          0          0          0          0
 
 1 epochs completed in 0.000 hours.
-Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/last.pt, 5.6MB
-Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/best.pt, 5.6MB
+Optimizer stripped from [каталог проверки]/smoke_out/run/training/P1/seed0/P1_seed0/weights/last.pt, 5.6MB
+Optimizer stripped from [каталог проверки]/smoke_out/run/training/P1/seed0/P1_seed0/weights/best.pt, 5.6MB
 
-Validating /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/best.pt...
-Ultralytics 8.3.0 🚀 Python-3.12.14 torch-2.5.1 CPU (arm64)
+Validating [каталог проверки]/smoke_out/run/training/P1/seed0/P1_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.16 torch-2.5.1 CPU (arm64)
 YOLOv8n summary (fused): 186 layers, 2,684,563 parameters, 0 gradients, 6.8 GFLOPs
 
                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 120.43it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 117.91it/s]
                    all          2          2          0          0          0          0
 Speed: 0.0ms preprocess, 3.4ms inference, 0.0ms loss, 0.1ms postprocess per image
-engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0, name=P2_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0
+engine/trainer: task=detect, mode=train, model=yolov8n.yaml, data=[каталог проверки]/smoke_out/prepared/data.yaml, epochs=1, time=None, patience=10, batch=2, imgsz=128, save=True, save_period=-1, cache=False, device=cpu, workers=0, project=[каталог проверки]/smoke_out/run/training/P2/seed0, name=P2_seed0, exist_ok=False, pretrained=False, optimizer=SGD, verbose=False, seed=0, deterministic=True, single_cls=True, rect=False, cos_lr=False, close_mosaic=0, resume=False, amp=False, fraction=1.0, profile=False, freeze=None, multi_scale=False, overlap_mask=True, mask_ratio=4, dropout=0.0, val=True, split=val, save_json=False, save_hybrid=False, conf=None, iou=0.7, max_det=300, half=False, dnn=False, plots=False, source=None, vid_stride=1, stream_buffer=False, visualize=False, augment=False, agnostic_nms=False, classes=None, retina_masks=False, embed=None, show=False, save_frames=False, save_txt=False, save_conf=False, save_crop=False, show_labels=True, show_conf=True, show_boxes=True, line_width=None, format=torchscript, keras=False, optimize=False, int8=False, dynamic=False, simplify=True, opset=None, workspace=4, nms=False, lr0=0.01, lrf=0.01, momentum=0.937, weight_decay=0.0005, warmup_epochs=0.0, warmup_momentum=0.8, warmup_bias_lr=0.1, box=7.5, cls=0.5, dfl=1.5, pose=12.0, kobj=1.0, label_smoothing=0.0, nbs=64, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, degrees=0.0, translate=0.1, scale=0.5, shear=0.0, perspective=0.0, flipud=0.0, fliplr=0.5, bgr=0.0, mosaic=1.0, mixup=0.0, copy_paste=0.0, copy_paste_mode=flip, auto_augment=randaugment, erasing=0.4, crop_fraction=1.0, cfg=None, tracker=botsort.yaml, save_dir=[каталог проверки]/smoke_out/run/training/P2/seed0/P2_seed0
 Overriding model.yaml nc=80 with nc=1
 
                    from  n    params  module                                       arguments                     
@@ -180,15 +178,15 @@ YOLOv8n summary: 249 layers, 2,690,403 parameters, 2,690,387 gradients, 6.9 GFLO
 
 Freezing layer 'model.22.dfl.conv.weight'
 
-train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
-train: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+train: Scanning [каталог проверки]/smoke_out/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
+train: Scanning [каталог проверки]/smoke_out/prepared/labels/train.cache... 14 images, 0 backgrounds, 0 corrupt: 100%|██████████| 14/14 [00:00<?, ?it/s]
 
-val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
-val: Scanning /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+val: Scanning [каталог проверки]/smoke_out/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
+val: Scanning [каталог проверки]/smoke_out/prepared/labels/val.cache... 2 images, 0 backgrounds, 0 corrupt: 100%|██████████| 2/2 [00:00<?, ?it/s]
 optimizer: SGD(lr=0.01, momentum=0.937) with parameter groups 63 weight(decay=0.0), 70 weight(decay=0.0005), 69 bias(decay=0.0)
 Image sizes 128 train, 128 val
 Using 0 dataloader workers
-Logging results to /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0
+Logging results to [каталог проверки]/smoke_out/run/training/P2/seed0/P2_seed0
 Starting training for 1 epochs...
 
       Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
@@ -197,30 +195,30 @@ Starting training for 1 epochs...
         1/1         0G      3.416       2.46      2.096          3        128:   0%|          | 0/7 [00:00<?, ?it/s]
         1/1         0G       1.83      1.575      1.147          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
         1/1         0G      3.326      2.488       2.29          2        128:   0%|          | 0/7 [00:00<?, ?it/s]
-        1/1         0G      3.326      2.488       2.29          2        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
-        1/1         0G      2.505      2.011      1.723          6        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
-        1/1         0G      2.288      1.878      1.579          3        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
-        1/1         0G      1.912      1.662      1.319          2        128:  43%|████▎     | 3/7 [00:00<00:00, 25.29it/s]
-        1/1         0G      1.912      1.662      1.319          2        128:  86%|████████▌ | 6/7 [00:00<00:00, 24.97it/s]
-        1/1         0G      1.639      1.506      1.131          5        128:  86%|████████▌ | 6/7 [00:00<00:00, 24.97it/s]
-        1/1         0G      1.639      1.506      1.131          5        128: 100%|██████████| 7/7 [00:00<00:00, 24.93it/s]
+        1/1         0G      3.326      2.488       2.29          2        128:  43%|████▎     | 3/7 [00:00<00:00, 22.72it/s]
+        1/1         0G      2.505      2.011      1.723          6        128:  43%|████▎     | 3/7 [00:00<00:00, 22.72it/s]
+        1/1         0G      2.288      1.878      1.579          3        128:  43%|████▎     | 3/7 [00:00<00:00, 22.72it/s]
+        1/1         0G      1.912      1.662      1.319          2        128:  43%|████▎     | 3/7 [00:00<00:00, 22.72it/s]
+        1/1         0G      1.912      1.662      1.319          2        128:  86%|████████▌ | 6/7 [00:00<00:00, 23.99it/s]
+        1/1         0G      1.639      1.506      1.131          5        128:  86%|████████▌ | 6/7 [00:00<00:00, 23.99it/s]
+        1/1         0G      1.639      1.506      1.131          5        128: 100%|██████████| 7/7 [00:00<00:00, 23.62it/s]
 
                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 143.68it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 88.42it/s]
                    all          2          2          0          0          0          0
 
 1 epochs completed in 0.000 hours.
-Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0/weights/last.pt, 5.6MB
-Optimizer stripped from /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0/weights/best.pt, 5.6MB
+Optimizer stripped from [каталог проверки]/smoke_out/run/training/P2/seed0/P2_seed0/weights/last.pt, 5.6MB
+Optimizer stripped from [каталог проверки]/smoke_out/run/training/P2/seed0/P2_seed0/weights/best.pt, 5.6MB
 
-Validating /Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P2/seed0/P2_seed0/weights/best.pt...
-Ultralytics 8.3.0 🚀 Python-3.12.14 torch-2.5.1 CPU (arm64)
+Validating [каталог проверки]/smoke_out/run/training/P2/seed0/P2_seed0/weights/best.pt...
+Ultralytics 8.3.0 🚀 Python-3.12.16 torch-2.5.1 CPU (arm64)
 YOLOv8n summary (fused): 186 layers, 2,684,563 parameters, 0 gradients, 6.8 GFLOPs
 
                  Class     Images  Instances      Box(P          R      mAP50  mAP50-95):   0%|          | 0/1 [00:00<?, ?it/s]
-                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 121.67it/s]
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 1/1 [00:00<00:00, 99.06it/s]
                    all          2          2          0          0          0          0
-Speed: 0.0ms preprocess, 3.4ms inference, 0.0ms loss, 0.1ms postprocess per image
+Speed: 0.0ms preprocess, 4.1ms inference, 0.0ms loss, 0.1ms postprocess per image
 {
   "status": "synthetic_smoke",
   "checks": [

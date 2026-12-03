@@ -8,7 +8,7 @@ import json
 import math
 import os
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 import numpy as np
 
@@ -209,6 +209,7 @@ def train_model(
     seed: int,
     length_pool_path: Path | None = None,
     train_options: dict[str, Any] | None = None,
+    batch_callback: Callable[[Any], None] | None = None,
 ) -> Path:
     """Обучает один вариант с заданным seed и возвращает путь к лучшим весам."""
     if method not in {"B0", "P1", "P2"}:
@@ -249,6 +250,8 @@ def train_model(
     trainer_type = _trainer_class(_dataset_class(YOLODataset), method, Path(kitti_root), seed, length_pool)
     # torch.device сохраняет выбранный индекс GPU в Ultralytics.
     trainer = trainer_type(overrides={**options, "device": torch.device(options["device"])})
+    if batch_callback is not None:
+        trainer.add_callback("on_train_batch_end", batch_callback)
     run_dir = Path(trainer.save_dir)
     metadata = {
         "status": "running",

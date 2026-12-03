@@ -41,8 +41,8 @@
     "exist_ok": false,
     "device": "cpu",
     "pretrained": false,
-    "data": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/prepared/data.yaml",
-    "project": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0",
+    "data": "[каталог проверки]/smoke_out/prepared/data.yaml",
+    "project": "[каталог проверки]/smoke_out/run/training/P1/seed0",
     "name": "P1_seed0",
     "seed": 0
   },
@@ -50,7 +50,7 @@
   "augmentation_stage": "original resolution, before resize and mosaic",
   "builtin_albumentations": false,
   "checkpoint_selection": "sharp validation mAP50-95",
-  "prepared_manifest_sha256": "e96d090455be675400fe7544e56c7e8ef4fac0a6592904a1ffb0d77de3de0ce5",
+  "prepared_manifest_sha256": "62803916c2b8518e42db359d9cda205fcef589e18dd8301da9ecbae8d988a77f",
   "length_pool_sha256": null,
   "initial_weights_sha256": null,
   "versions": {
@@ -60,6 +60,6 @@
     "numpy": "1.26.4",
     "opencv-python": "4.10.0.84"
   },
-  "best_weights": "/Users/enterxx/Desktop/university/4course/smz/artifacts/teacher_review_2026_11_29/run/training/P1/seed0/P1_seed0/weights/best.pt",
-  "best_weights_sha256": "6a8341026dbb6e7abc55b62a6ccb8cdd0361b6fb9f5cf1e59d0aa1a4a1db2161"
+  "best_weights": "[каталог проверки]/smoke_out/run/training/P1/seed0/P1_seed0/weights/best.pt",
+  "best_weights_sha256": "1301867d13ff0316897cbc0b69a7ed235422a38050d1050f3c2fd735dbfca5de"
 }

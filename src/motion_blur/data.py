@@ -152,7 +152,8 @@ def _sha256(path: Path) -> str:
     return digest.hexdigest()
 
 
-def _attach_image(source: Path, destination: Path) -> None:
+def attach_image(source: Path, destination: Path) -> None:
+    """Использует ссылку или побайтовую копию, если ссылки недоступны."""
     if destination.is_symlink():
         if destination.resolve() != source.resolve():
             raise FileExistsError(f"{destination}: points to a different source image")
@@ -275,7 +276,7 @@ def prepare_dataset(
             raise FileExistsError(f"{images}: contains images outside the fixed split")
         for frame_id in ids:
             source_image, yolo = records[frame_id]
-            _attach_image(source_image, images / source_image.name)
+            attach_image(source_image, images / source_image.name)
             (labels / f"{frame_id}.txt").write_text(yolo, encoding="utf-8")
         split_path = output / "splits" / f"{name}.txt"
         split_path.parent.mkdir(parents=True, exist_ok=True)

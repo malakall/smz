@@ -7,7 +7,8 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "smz_experiment.zip"
 FOLDERS = ("src/motion_blur", "tests", "configs", "docs", "notebooks", "splits", "validation", "scripts")
 FILES = (
-    "README.md", "pyproject.toml", "requirements.txt", ".gitignore",
+    "README.md", "pyproject.toml", "requirements.txt", ".gitignore", ".gitattributes",
+    ".github/workflows/windows-check.yml",
 )
 DOCUMENTS = (
     "Саватеев_методика_после_замечаний.docx", "Эксперимент_протокол_и_реализация.docx",
@@ -20,6 +21,7 @@ def main() -> None:
     for folder in FOLDERS:
         paths.extend(p for p in (ROOT / folder).rglob("*")
                      if p.is_file() and "__pycache__" not in p.parts
+                     and p.suffix != ".cache" and p.name != "MESSAGE_TO_TEACHER.md"
                      and not p.name.startswith(".") and not p.is_relative_to(ROOT / "docs/archive"))
     with ZipFile(OUTPUT, "w", compression=ZIP_DEFLATED) as archive:
         for path in sorted(set(paths)):
